@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T20:44:40.203Z",
-  "attemptedAt": "2026-12-06T20:44:40.203Z",
+  "generatedAt": "2026-12-07T08:38:24.541Z",
+  "attemptedAt": "2026-12-07T08:38:24.541Z",
   "sources": [
     {
       "id": "odaily",
@@ -10,9 +10,9 @@
         "crypto"
       ],
       "status": "ready",
-      "count": 6,
-      "lastSuccessAt": "2026-12-06T20:44:40.203Z",
-      "lastAttemptAt": "2026-12-06T20:44:40.203Z",
+      "count": 7,
+      "lastSuccessAt": "2026-12-07T08:38:24.541Z",
+      "lastAttemptAt": "2026-12-07T08:38:24.541Z",
       "access": "public-rss-headlines-links",
       "aggregator": false,
       "endpoint": "https://rss.odaily.news/rss/newsflash"
@@ -25,8 +25,8 @@
       ],
       "status": "ready",
       "count": 20,
-      "lastSuccessAt": "2026-12-06T20:44:40.203Z",
-      "lastAttemptAt": "2026-12-06T20:44:40.203Z",
+      "lastSuccessAt": "2026-12-07T08:38:24.541Z",
+      "lastAttemptAt": "2026-12-07T08:38:24.541Z",
       "access": "public-rss-headlines-links",
       "aggregator": false,
       "endpoint": "https://www.theblock.co/rss.xml"
@@ -39,8 +39,8 @@
       ],
       "status": "ready",
       "count": 10,
-      "lastSuccessAt": "2026-12-06T20:44:40.203Z",
-      "lastAttemptAt": "2026-12-06T20:44:40.203Z",
+      "lastSuccessAt": "2026-12-07T08:38:24.541Z",
+      "lastAttemptAt": "2026-12-07T08:38:24.541Z",
       "access": "public-rss-headlines-links",
       "aggregator": false,
       "endpoint": "https://cryptoslate.com/feed/"
@@ -54,7 +54,7 @@
       "status": "error",
       "count": 0,
       "lastSuccessAt": "2026-10-06T08:49:45.788Z",
-      "lastAttemptAt": "2026-12-06T20:44:40.203Z",
+      "lastAttemptAt": "2026-12-07T08:38:24.541Z",
       "access": "public-rss-headlines-links",
       "aggregator": false,
       "endpoint": "https://abmedia.io/feed",
@@ -67,9 +67,9 @@
         "crypto"
       ],
       "status": "ready",
-      "count": 2,
-      "lastSuccessAt": "2026-12-06T20:44:40.203Z",
-      "lastAttemptAt": "2026-12-06T20:44:40.203Z",
+      "count": 1,
+      "lastSuccessAt": "2026-12-07T08:38:24.541Z",
+      "lastAttemptAt": "2026-12-07T08:38:24.541Z",
       "access": "public-rss-headlines-links",
       "aggregator": false,
       "endpoint": "https://www.blocktempo.com/feed/"
@@ -80,13 +80,14 @@
       "markets": [
         "crypto"
       ],
-      "status": "ready",
+      "status": "error",
       "count": 25,
       "lastSuccessAt": "2026-12-06T20:44:40.203Z",
-      "lastAttemptAt": "2026-12-06T20:44:40.203Z",
+      "lastAttemptAt": "2026-12-07T08:38:24.541Z",
       "access": "public-rss-headlines-links",
       "aggregator": false,
-      "endpoint": "https://www.coindesk.com/arc/outboundfeeds/rss/?outputType=xml"
+      "endpoint": "https://www.coindesk.com/arc/outboundfeeds/rss/?outputType=xml",
+      "message": "HTTP 429"
     },
     {
       "id": "cointelegraph",
@@ -96,8 +97,8 @@
       ],
       "status": "ready",
       "count": 30,
-      "lastSuccessAt": "2026-12-06T20:44:40.203Z",
-      "lastAttemptAt": "2026-12-06T20:44:40.203Z",
+      "lastSuccessAt": "2026-12-07T08:38:24.541Z",
+      "lastAttemptAt": "2026-12-07T08:38:24.541Z",
       "access": "public-rss-headlines-links",
       "aggregator": false,
       "endpoint": "https://cointelegraph.com/rss"
@@ -110,8 +111,8 @@
       ],
       "status": "ready",
       "count": 15,
-      "lastSuccessAt": "2026-12-06T20:44:40.203Z",
-      "lastAttemptAt": "2026-12-06T20:44:40.203Z",
+      "lastSuccessAt": "2026-12-07T08:38:24.541Z",
+      "lastAttemptAt": "2026-12-07T08:38:24.541Z",
       "access": "public-rss-headlines-links",
       "aggregator": false,
       "endpoint": "https://www.federalreserve.gov/feeds/press_monetary.xml"
@@ -124,8 +125,8 @@
       ],
       "status": "ready",
       "count": 12,
-      "lastSuccessAt": "2026-12-06T20:44:40.203Z",
-      "lastAttemptAt": "2026-12-06T20:44:40.203Z",
+      "lastSuccessAt": "2026-12-07T08:38:24.541Z",
+      "lastAttemptAt": "2026-12-07T08:38:24.541Z",
       "access": "public-rss-headlines-links",
       "aggregator": false,
       "endpoint": "https://www.bls.gov/feed/cpi.rss"
@@ -138,8 +139,8 @@
       ],
       "status": "ready",
       "count": 12,
-      "lastSuccessAt": "2026-12-06T20:44:40.203Z",
-      "lastAttemptAt": "2026-12-06T20:44:40.203Z",
+      "lastSuccessAt": "2026-12-07T08:38:24.541Z",
+      "lastAttemptAt": "2026-12-07T08:38:24.541Z",
       "access": "public-rss-headlines-links",
       "aggregator": false,
       "endpoint": "https://www.bls.gov/feed/empsit.rss"
@@ -152,8 +153,8 @@
       ],
       "status": "ready",
       "count": 2,
-      "lastSuccessAt": "2026-12-06T20:44:40.203Z",
-      "lastAttemptAt": "2026-12-06T20:44:40.203Z",
+      "lastSuccessAt": "2026-12-07T08:38:24.541Z",
+      "lastAttemptAt": "2026-12-07T08:38:24.541Z",
       "access": "public-rss-headlines-links",
       "aggregator": false,
       "endpoint": "https://www.sec.gov/news/pressreleases.rss"
@@ -166,8 +167,8 @@
       ],
       "status": "ready",
       "count": 50,
-      "lastSuccessAt": "2026-12-06T20:44:40.203Z",
-      "lastAttemptAt": "2026-12-06T20:44:40.203Z",
+      "lastSuccessAt": "2026-12-07T08:38:24.541Z",
+      "lastAttemptAt": "2026-12-07T08:38:24.541Z",
       "access": "public-rss-headlines-links",
       "aggregator": false,
       "endpoint": "https://blog.ethereum.org/en/feed.xml"
@@ -180,8 +181,8 @@
       ],
       "status": "ready",
       "count": 19,
-      "lastSuccessAt": "2026-12-06T20:44:40.203Z",
-      "lastAttemptAt": "2026-12-06T20:44:40.203Z",
+      "lastSuccessAt": "2026-12-07T08:38:24.541Z",
+      "lastAttemptAt": "2026-12-07T08:38:24.541Z",
       "access": "public-rss-headlines-links",
       "aggregator": false,
       "endpoint": "https://blog.kraken.com/feed"
@@ -194,8 +195,8 @@
       ],
       "status": "ready",
       "count": 1,
-      "lastSuccessAt": "2026-12-06T20:44:40.203Z",
-      "lastAttemptAt": "2026-12-06T20:44:40.203Z",
+      "lastSuccessAt": "2026-12-07T08:38:24.541Z",
+      "lastAttemptAt": "2026-12-07T08:38:24.541Z",
       "access": "public-rss-headlines-links",
       "aggregator": false,
       "endpoint": "https://www.cftc.gov/RSS/RSSGP/rssgp.xml"
@@ -208,8 +209,8 @@
       ],
       "status": "ready",
       "count": 10,
-      "lastSuccessAt": "2026-12-06T20:44:40.203Z",
-      "lastAttemptAt": "2026-12-06T20:44:40.203Z",
+      "lastSuccessAt": "2026-12-07T08:38:24.541Z",
+      "lastAttemptAt": "2026-12-07T08:38:24.541Z",
       "access": "public-rss-headlines-links",
       "aggregator": false,
       "endpoint": "https://github.com/bitcoin/bitcoin/releases.atom"
@@ -221,9 +222,9 @@
         "crypto"
       ],
       "status": "ready",
-      "count": 9,
-      "lastSuccessAt": "2026-12-06T20:44:40.203Z",
-      "lastAttemptAt": "2026-12-06T20:44:40.203Z",
+      "count": 10,
+      "lastSuccessAt": "2026-12-07T08:38:24.541Z",
+      "lastAttemptAt": "2026-12-07T08:38:24.541Z",
       "endpoint": "https://api.bitget.com/api/v2/public/annoucements?language=zh_CN",
       "access": "public-announcement-headlines-links"
     },
@@ -237,62 +238,494 @@
       "id": "fed-calendar",
       "status": "ready",
       "count": 48,
-      "lastSuccessAt": "2026-12-06T20:44:40.203Z",
-      "lastAttemptAt": "2026-12-06T20:44:40.203Z"
+      "lastSuccessAt": "2026-12-07T08:38:24.541Z",
+      "lastAttemptAt": "2026-12-07T08:38:24.541Z"
     },
     {
       "id": "bea-calendar",
       "status": "ready",
       "count": 3,
-      "lastSuccessAt": "2026-12-06T20:44:40.203Z",
-      "lastAttemptAt": "2026-12-06T20:44:40.203Z"
+      "lastSuccessAt": "2026-12-07T08:38:24.541Z",
+      "lastAttemptAt": "2026-12-07T08:38:24.541Z"
     },
     {
       "id": "foresight-calendar",
       "status": "ready",
-      "count": 8,
-      "lastSuccessAt": "2026-12-06T20:44:40.203Z",
-      "lastAttemptAt": "2026-12-06T20:44:40.203Z"
+      "count": 9,
+      "lastSuccessAt": "2026-12-07T08:38:24.541Z",
+      "lastAttemptAt": "2026-12-07T08:38:24.541Z"
     },
     {
       "id": "nyse-calendar",
       "status": "error",
       "count": 34,
       "lastSuccessAt": "2026-12-06T07:51:52.080Z",
-      "lastAttemptAt": "2026-12-06T20:44:40.203Z",
+      "lastAttemptAt": "2026-12-07T08:38:24.541Z",
       "message": "NYSE holiday table missing"
     },
     {
       "id": "ethereum-upgrades",
       "status": "ready",
       "count": 1,
-      "lastSuccessAt": "2026-12-06T20:44:40.203Z",
-      "lastAttemptAt": "2026-12-06T20:44:40.203Z"
+      "lastSuccessAt": "2026-12-07T08:38:24.541Z",
+      "lastAttemptAt": "2026-12-07T08:38:24.541Z"
     },
     {
       "id": "aptos",
       "status": "error",
       "count": 1,
       "lastSuccessAt": "2026-10-06T08:49:45.788Z",
-      "lastAttemptAt": "2026-12-06T20:44:40.203Z",
+      "lastAttemptAt": "2026-12-07T08:38:24.541Z",
       "message": "HTTP 429"
     },
     {
       "id": "bls-calendar",
       "status": "ready",
       "count": 53,
-      "lastSuccessAt": "2026-12-06T20:44:40.203Z",
-      "lastAttemptAt": "2026-12-06T20:44:40.203Z"
+      "lastSuccessAt": "2026-12-07T08:38:24.541Z",
+      "lastAttemptAt": "2026-12-07T08:38:24.541Z"
     },
     {
       "id": "aave-governance",
       "status": "ready",
       "count": 200,
-      "lastSuccessAt": "2026-12-06T20:44:40.203Z",
-      "lastAttemptAt": "2026-12-06T20:44:40.203Z"
+      "lastSuccessAt": "2026-12-07T08:38:24.541Z",
+      "lastAttemptAt": "2026-12-07T08:38:24.541Z"
     }
   ],
   "news": [
+    {
+      "id": "2c8e1e613faa6303a473",
+      "title": "Bithumb将上线FHE韩元交易对",
+      "link": "https://www.odaily.news/zh-CN/newsflash/543711",
+      "publishedAt": "2026-12-07T08:32:04.000Z",
+      "source": "Odaily 星球日報",
+      "sourceId": "odaily",
+      "markets": [
+        "crypto"
+      ],
+      "kind": "news",
+      "verified": "publisher-feed",
+      "fetchedAt": "2026-12-07T08:38:25.810Z",
+      "contentType": "news",
+      "impact": {
+        "stars": null,
+        "impactImportance": null,
+        "reason": "尚未評估；標題不足以判定影響力",
+        "ruleVersion": "unassessed-v1",
+        "evidence": null,
+        "sourceConfidence": null,
+        "analysisConfidence": null,
+        "direction": null,
+        "sourceId": "odaily"
+      },
+      "assets": [],
+      "titleZh": "Bithumb將上線FHE韓元交易對",
+      "translationStatus": "translated",
+      "translationMethod": "machine-title-only"
+    },
+    {
+      "id": "ad56da7d56a970b50073",
+      "title": "BTC全网9家交易所资金费率集体转负",
+      "link": "https://www.odaily.news/zh-CN/newsflash/543712",
+      "publishedAt": "2026-12-07T08:31:50.000Z",
+      "source": "Odaily 星球日報",
+      "sourceId": "odaily",
+      "markets": [
+        "crypto"
+      ],
+      "kind": "news",
+      "verified": "publisher-feed",
+      "fetchedAt": "2026-12-07T08:38:25.810Z",
+      "contentType": "news",
+      "impact": {
+        "stars": null,
+        "impactImportance": null,
+        "reason": "尚未評估；標題不足以判定影響力",
+        "ruleVersion": "unassessed-v1",
+        "evidence": null,
+        "sourceConfidence": null,
+        "analysisConfidence": null,
+        "direction": null,
+        "sourceId": "odaily"
+      },
+      "assets": [
+        {
+          "id": "crypto:bitcoin",
+          "market": "crypto",
+          "symbol": "BTC",
+          "name": "比特幣",
+          "aliases": [
+            "Bitcoin",
+            "比特币",
+            "bitcoin"
+          ],
+          "projectId": "bitcoin",
+          "venueSymbol": "BTCUSDT"
+        }
+      ],
+      "titleZh": "BTC全網9家交易所資金費率集體轉負",
+      "translationStatus": "translated",
+      "translationMethod": "machine-title-only"
+    },
+    {
+      "id": "fa3de5efadbb80c22cb1",
+      "title": "Bitget 关于暂停 SHIB - Binance Smart Chain 网络提现服务的公告",
+      "link": "https://www.bitget.com/zh-CN/support/articles/12560603902491",
+      "publishedAt": "2026-12-07T08:24:35.084Z",
+      "source": "Bitget 官方公告",
+      "sourceId": "bitget",
+      "markets": [
+        "crypto"
+      ],
+      "kind": "news",
+      "verified": "official-source",
+      "fetchedAt": "2026-12-07T08:38:24.541Z",
+      "contentType": "news",
+      "impact": {
+        "stars": null,
+        "ruleVersion": "unassessed-v1",
+        "reason": "官方公告，未評估影響力"
+      },
+      "assets": [],
+      "titleZh": "Bitget 關於暫停 SHIB - Binance Smart Chain 網路提現服務的公告",
+      "translationStatus": "translated",
+      "translationMethod": "machine-title-only"
+    },
+    {
+      "id": "1153266a1dd2d3bf5da7",
+      "title": "ETH突破1500 USDT，24H涨幅7.09%",
+      "link": "https://www.odaily.news/zh-CN/newsflash/543709",
+      "publishedAt": "2026-12-07T08:08:15.000Z",
+      "source": "Odaily 星球日報",
+      "sourceId": "odaily",
+      "markets": [
+        "crypto"
+      ],
+      "kind": "news",
+      "verified": "publisher-feed",
+      "fetchedAt": "2026-12-07T08:38:25.810Z",
+      "contentType": "news",
+      "impact": {
+        "stars": null,
+        "impactImportance": null,
+        "reason": "尚未評估；標題不足以判定影響力",
+        "ruleVersion": "unassessed-v1",
+        "evidence": null,
+        "sourceConfidence": null,
+        "analysisConfidence": null,
+        "direction": null,
+        "sourceId": "odaily"
+      },
+      "assets": [
+        {
+          "id": "crypto:ethereum",
+          "market": "crypto",
+          "symbol": "ETH",
+          "name": "以太坊",
+          "aliases": [
+            "Ethereum",
+            "以太幣",
+            "以太币",
+            "ethereum"
+          ],
+          "projectId": "ethereum",
+          "venueSymbol": "ETHUSDT"
+        },
+        {
+          "id": "crypto:tether",
+          "market": "crypto",
+          "symbol": "USDT",
+          "name": "Tether",
+          "aliases": [
+            "泰達幣",
+            "tether"
+          ],
+          "projectId": "tether",
+          "venueSymbol": null
+        }
+      ],
+      "titleZh": "ETH突破1500 USDT，24H漲幅7.09%",
+      "translationStatus": "translated",
+      "translationMethod": "machine-title-only"
+    },
+    {
+      "id": "d0dada7cdf91b4d78a4c",
+      "title": "Bitget 现货跟单已支持2个交易对",
+      "link": "https://www.bitget.com/zh-CN/support/articles/12560603902490",
+      "publishedAt": "2026-12-07T07:41:00.095Z",
+      "source": "Bitget 官方公告",
+      "sourceId": "bitget",
+      "markets": [
+        "crypto"
+      ],
+      "kind": "news",
+      "verified": "official-source",
+      "fetchedAt": "2026-12-07T08:38:24.541Z",
+      "contentType": "news",
+      "impact": {
+        "stars": null,
+        "ruleVersion": "unassessed-v1",
+        "reason": "官方公告，未評估影響力"
+      },
+      "assets": [],
+      "titleZh": "Bitget 現貨跟單已支援2個交易對",
+      "translationStatus": "translated",
+      "translationMethod": "machine-title-only"
+    },
+    {
+      "id": "9e0c5bed6a12e58745ec",
+      "title": "Upbit将上线SAPIEN的BTC、USDT交易对",
+      "link": "https://www.odaily.news/zh-CN/newsflash/543701",
+      "publishedAt": "2026-12-07T07:32:17.000Z",
+      "source": "Odaily 星球日報",
+      "sourceId": "odaily",
+      "markets": [
+        "crypto"
+      ],
+      "kind": "news",
+      "verified": "publisher-feed",
+      "fetchedAt": "2026-12-07T08:38:25.810Z",
+      "contentType": "news",
+      "impact": {
+        "stars": null,
+        "impactImportance": null,
+        "reason": "尚未評估；標題不足以判定影響力",
+        "ruleVersion": "unassessed-v1",
+        "evidence": null,
+        "sourceConfidence": null,
+        "analysisConfidence": null,
+        "direction": null,
+        "sourceId": "odaily"
+      },
+      "assets": [
+        {
+          "id": "crypto:bitcoin",
+          "market": "crypto",
+          "symbol": "BTC",
+          "name": "比特幣",
+          "aliases": [
+            "Bitcoin",
+            "比特币",
+            "bitcoin"
+          ],
+          "projectId": "bitcoin",
+          "venueSymbol": "BTCUSDT"
+        },
+        {
+          "id": "crypto:tether",
+          "market": "crypto",
+          "symbol": "USDT",
+          "name": "Tether",
+          "aliases": [
+            "泰達幣",
+            "tether"
+          ],
+          "projectId": "tether",
+          "venueSymbol": null
+        }
+      ],
+      "titleZh": "Upbit將上線SAPIEN的BTC、USDT交易對",
+      "translationStatus": "translated",
+      "translationMethod": "machine-title-only"
+    },
+    {
+      "id": "8a24a3f54dcc7fae554c",
+      "title": "Upbit将在韩元市场上线STRK代币",
+      "link": "https://www.odaily.news/zh-CN/newsflash/543695",
+      "publishedAt": "2026-12-07T07:11:40.000Z",
+      "source": "Odaily 星球日報",
+      "sourceId": "odaily",
+      "markets": [
+        "crypto"
+      ],
+      "kind": "news",
+      "verified": "publisher-feed",
+      "fetchedAt": "2026-12-07T08:38:25.810Z",
+      "contentType": "news",
+      "impact": {
+        "stars": null,
+        "impactImportance": null,
+        "reason": "尚未評估；標題不足以判定影響力",
+        "ruleVersion": "unassessed-v1",
+        "evidence": null,
+        "sourceConfidence": null,
+        "analysisConfidence": null,
+        "direction": null,
+        "sourceId": "odaily"
+      },
+      "assets": [],
+      "titleZh": "Upbit將在韓元市場上線STRK代幣",
+      "translationStatus": "translated",
+      "translationMethod": "machine-title-only"
+    },
+    {
+      "id": "b3e298f0143bb2b952ee",
+      "title": "全额偿还Coinbase信贷额度，The Smarter Web Company出售805枚比特币",
+      "link": "https://www.odaily.news/zh-CN/newsflash/543693",
+      "publishedAt": "2026-12-07T07:10:24.000Z",
+      "source": "Odaily 星球日報",
+      "sourceId": "odaily",
+      "markets": [
+        "crypto"
+      ],
+      "kind": "news",
+      "verified": "publisher-feed",
+      "fetchedAt": "2026-12-07T08:38:25.810Z",
+      "contentType": "news",
+      "impact": {
+        "stars": null,
+        "impactImportance": null,
+        "reason": "尚未評估；標題不足以判定影響力",
+        "ruleVersion": "unassessed-v1",
+        "evidence": null,
+        "sourceConfidence": null,
+        "analysisConfidence": null,
+        "direction": null,
+        "sourceId": "odaily"
+      },
+      "assets": [
+        {
+          "id": "crypto:bitcoin",
+          "market": "crypto",
+          "symbol": "BTC",
+          "name": "比特幣",
+          "aliases": [
+            "Bitcoin",
+            "比特币",
+            "bitcoin"
+          ],
+          "projectId": "bitcoin",
+          "venueSymbol": "BTCUSDT"
+        }
+      ],
+      "titleZh": "全額償還Coinbase信貸額度，The Smarter Web Company賣出805枚比特幣",
+      "translationStatus": "translated",
+      "translationMethod": "machine-title-only"
+    },
+    {
+      "id": "5122451fc3ded359fc99",
+      "title": "Bitget 关于恢复 USDC - Monad 提币的公告",
+      "link": "https://www.bitget.com/zh-CN/support/articles/12560603902485",
+      "publishedAt": "2026-12-07T06:32:40.067Z",
+      "source": "Bitget 官方公告",
+      "sourceId": "bitget",
+      "markets": [
+        "crypto"
+      ],
+      "kind": "news",
+      "verified": "official-source",
+      "fetchedAt": "2026-12-07T08:38:24.541Z",
+      "contentType": "news",
+      "impact": {
+        "stars": null,
+        "ruleVersion": "unassessed-v1",
+        "reason": "官方公告，未評估影響力"
+      },
+      "assets": [
+        {
+          "id": "crypto:usd-coin",
+          "market": "crypto",
+          "symbol": "USDC",
+          "name": "USD Coin",
+          "aliases": [
+            "usd-coin"
+          ],
+          "projectId": "usd-coin",
+          "venueSymbol": null
+        }
+      ],
+      "titleZh": "Bitget 關於恢復 USDC - Monad 提幣的公告",
+      "translationStatus": "translated",
+      "translationMethod": "machine-title-only"
+    },
+    {
+      "id": "da5f4c6c9cfe26fad2ca",
+      "title": "Spot bitcoin ETFs shed $1.8 billion in second-largest weekly outflow on record",
+      "link": "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864",
+      "publishedAt": "2026-12-07T06:11:51.000Z",
+      "source": "The Block",
+      "sourceId": "theblock",
+      "markets": [
+        "crypto"
+      ],
+      "kind": "news",
+      "verified": "publisher-feed",
+      "fetchedAt": "2026-12-07T08:38:24.699Z",
+      "contentType": "news",
+      "impact": {
+        "stars": null,
+        "impactImportance": null,
+        "reason": "尚未評估；標題不足以判定影響力",
+        "ruleVersion": "unassessed-v1",
+        "evidence": null,
+        "sourceConfidence": null,
+        "analysisConfidence": null,
+        "direction": null,
+        "sourceId": "theblock"
+      },
+      "assets": [
+        {
+          "id": "crypto:bitcoin",
+          "market": "crypto",
+          "symbol": "BTC",
+          "name": "比特幣",
+          "aliases": [
+            "Bitcoin",
+            "比特币",
+            "bitcoin"
+          ],
+          "projectId": "bitcoin",
+          "venueSymbol": "BTCUSDT"
+        }
+      ],
+      "titleZh": "現貨比特幣 ETF 損失 18 億美元，創下有史以來第二大周流出量",
+      "translationStatus": "translated",
+      "translationMethod": "machine-title-only"
+    },
+    {
+      "id": "03ce88feb9809b1239fe",
+      "title": "馬斯克：比特幣很安全，但超級智慧將終結人類勞動",
+      "link": "https://www.blocktempo.com/elon-musk-tim-pool-show-bitcoin-safe-superintelligence-tsunami-labor-future/",
+      "publishedAt": "2026-12-07T05:40:00.000Z",
+      "source": "動區動趨 BlockTempo",
+      "sourceId": "blocktempo",
+      "markets": [
+        "crypto"
+      ],
+      "kind": "news",
+      "verified": "publisher-feed",
+      "fetchedAt": "2026-12-07T08:38:24.855Z",
+      "contentType": "news",
+      "impact": {
+        "stars": null,
+        "impactImportance": null,
+        "reason": "尚未評估；標題不足以判定影響力",
+        "ruleVersion": "unassessed-v1",
+        "evidence": null,
+        "sourceConfidence": null,
+        "analysisConfidence": null,
+        "direction": null,
+        "sourceId": "blocktempo"
+      },
+      "assets": [
+        {
+          "id": "crypto:bitcoin",
+          "market": "crypto",
+          "symbol": "BTC",
+          "name": "比特幣",
+          "aliases": [
+            "Bitcoin",
+            "比特币",
+            "bitcoin"
+          ],
+          "projectId": "bitcoin",
+          "venueSymbol": "BTCUSDT"
+        }
+      ],
+      "titleZh": "馬斯克：比特幣很安全，但超級智慧將終結人類勞動",
+      "translationStatus": "translated"
+    },
     {
       "id": "c6a32b4071667059ca94",
       "title": "Bitget 现货跟单已支持 rULCC/USDT",
@@ -342,7 +775,7 @@
       ],
       "kind": "news",
       "verified": "publisher-feed",
-      "fetchedAt": "2026-12-06T20:44:40.321Z",
+      "fetchedAt": "2026-12-07T08:38:24.700Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -372,8 +805,8 @@
         }
       ],
       "titleZh": "Vitalik Buterin 表示以太坊驗證器背後的加密技術“不再安全”",
-      "translationStatus": "translated",
-      "translationMethod": "machine-title-only"
+      "translationMethod": "machine-title-only",
+      "translationStatus": "translated"
     },
     {
       "id": "3a9cd0b4015c8653dcee",
@@ -387,7 +820,7 @@
       ],
       "kind": "news",
       "verified": "publisher-feed",
-      "fetchedAt": "2026-12-06T20:44:40.355Z",
+      "fetchedAt": "2026-12-07T08:38:24.743Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -402,8 +835,8 @@
       },
       "assets": [],
       "titleZh": "BitGo 執行長表示，他沒有發現美國政府密碼學簡報的證據",
-      "translationStatus": "translated",
-      "translationMethod": "machine-title-only"
+      "translationMethod": "machine-title-only",
+      "translationStatus": "translated"
     },
     {
       "id": "9708ed5852cef506a045",
@@ -490,7 +923,7 @@
       ],
       "kind": "news",
       "verified": "publisher-feed",
-      "fetchedAt": "2026-12-06T20:44:40.530Z",
+      "fetchedAt": "2026-12-07T08:38:24.969Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -606,7 +1039,7 @@
       ],
       "kind": "news",
       "verified": "publisher-feed",
-      "fetchedAt": "2026-12-06T20:44:40.531Z",
+      "fetchedAt": "2026-12-07T08:38:24.969Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -1291,7 +1724,7 @@
       ],
       "kind": "news",
       "verified": "publisher-feed",
-      "fetchedAt": "2026-12-06T20:44:40.322Z",
+      "fetchedAt": "2026-12-07T08:38:24.700Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -1365,7 +1798,7 @@
       ],
       "kind": "news",
       "verified": "publisher-feed",
-      "fetchedAt": "2026-12-06T20:44:40.322Z",
+      "fetchedAt": "2026-12-07T08:38:24.700Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -1642,7 +2075,7 @@
       ],
       "kind": "news",
       "verified": "publisher-feed",
-      "fetchedAt": "2026-12-06T20:44:40.322Z",
+      "fetchedAt": "2026-12-07T08:38:24.700Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -1806,7 +2239,7 @@
       ],
       "kind": "news",
       "verified": "publisher-feed",
-      "fetchedAt": "2026-12-06T20:44:40.531Z",
+      "fetchedAt": "2026-12-07T08:38:24.969Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -2217,7 +2650,7 @@
       ],
       "kind": "news",
       "verified": "publisher-feed",
-      "fetchedAt": "2026-12-06T20:44:40.531Z",
+      "fetchedAt": "2026-12-07T08:38:24.969Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -2351,7 +2784,7 @@
       ],
       "kind": "news",
       "verified": "publisher-feed",
-      "fetchedAt": "2026-12-06T20:44:40.531Z",
+      "fetchedAt": "2026-12-07T08:38:24.969Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -2811,7 +3244,7 @@
       ],
       "kind": "news",
       "verified": "publisher-feed",
-      "fetchedAt": "2026-12-06T20:44:40.322Z",
+      "fetchedAt": "2026-12-07T08:38:24.700Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -3257,7 +3690,7 @@
       ],
       "kind": "news",
       "verified": "publisher-feed",
-      "fetchedAt": "2026-12-06T20:44:40.322Z",
+      "fetchedAt": "2026-12-07T08:38:24.701Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -3627,7 +4060,7 @@
       ],
       "kind": "news",
       "verified": "publisher-feed",
-      "fetchedAt": "2026-12-06T20:44:40.322Z",
+      "fetchedAt": "2026-12-07T08:38:24.701Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -3701,7 +4134,7 @@
       ],
       "kind": "news",
       "verified": "publisher-feed",
-      "fetchedAt": "2026-12-06T20:44:40.531Z",
+      "fetchedAt": "2026-12-07T08:38:24.969Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -3745,7 +4178,7 @@
       ],
       "kind": "news",
       "verified": "publisher-feed",
-      "fetchedAt": "2026-12-06T20:44:40.322Z",
+      "fetchedAt": "2026-12-07T08:38:24.701Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -3789,7 +4222,7 @@
       ],
       "kind": "news",
       "verified": "publisher-feed",
-      "fetchedAt": "2026-12-06T20:44:40.531Z",
+      "fetchedAt": "2026-12-07T08:38:24.969Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -3819,7 +4252,7 @@
       ],
       "kind": "news",
       "verified": "publisher-feed",
-      "fetchedAt": "2026-12-06T20:44:40.322Z",
+      "fetchedAt": "2026-12-07T08:38:24.701Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -3879,7 +4312,7 @@
       ],
       "kind": "news",
       "verified": "publisher-feed",
-      "fetchedAt": "2026-12-06T20:44:40.531Z",
+      "fetchedAt": "2026-12-07T08:38:24.969Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -3963,7 +4396,7 @@
       ],
       "kind": "news",
       "verified": "publisher-feed",
-      "fetchedAt": "2026-12-06T20:44:40.531Z",
+      "fetchedAt": "2026-12-07T08:38:24.969Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -4006,7 +4439,7 @@
       ],
       "kind": "news",
       "verified": "publisher-feed",
-      "fetchedAt": "2026-12-06T20:44:40.323Z",
+      "fetchedAt": "2026-12-07T08:38:24.701Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -4124,7 +4557,7 @@
       ],
       "kind": "news",
       "verified": "publisher-feed",
-      "fetchedAt": "2026-12-06T20:44:40.531Z",
+      "fetchedAt": "2026-12-07T08:38:24.969Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -4212,7 +4645,7 @@
       ],
       "kind": "news",
       "verified": "publisher-feed",
-      "fetchedAt": "2026-12-06T20:44:40.531Z",
+      "fetchedAt": "2026-12-07T08:38:24.970Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -4286,7 +4719,7 @@
       ],
       "kind": "news",
       "verified": "publisher-feed",
-      "fetchedAt": "2026-12-06T20:44:40.323Z",
+      "fetchedAt": "2026-12-07T08:38:24.701Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -4460,7 +4893,7 @@
       ],
       "kind": "news",
       "verified": "publisher-feed",
-      "fetchedAt": "2026-12-06T20:44:40.323Z",
+      "fetchedAt": "2026-12-07T08:38:24.701Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -4577,7 +5010,7 @@
       ],
       "kind": "news",
       "verified": "publisher-feed",
-      "fetchedAt": "2026-12-06T20:44:40.323Z",
+      "fetchedAt": "2026-12-07T08:38:24.701Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -4781,7 +5214,7 @@
       ],
       "kind": "news",
       "verified": "publisher-feed",
-      "fetchedAt": "2026-12-06T20:44:40.531Z",
+      "fetchedAt": "2026-12-07T08:38:24.970Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -4811,7 +5244,7 @@
       ],
       "kind": "news",
       "verified": "publisher-feed",
-      "fetchedAt": "2026-12-06T20:44:40.531Z",
+      "fetchedAt": "2026-12-07T08:38:24.970Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -4907,7 +5340,7 @@
       ],
       "kind": "news",
       "verified": "publisher-feed",
-      "fetchedAt": "2026-12-06T20:44:40.531Z",
+      "fetchedAt": "2026-12-07T08:38:24.970Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -4995,7 +5428,7 @@
       ],
       "kind": "news",
       "verified": "publisher-feed",
-      "fetchedAt": "2026-12-06T20:44:40.323Z",
+      "fetchedAt": "2026-12-07T08:38:24.701Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -5069,7 +5502,7 @@
       ],
       "kind": "news",
       "verified": "publisher-feed",
-      "fetchedAt": "2026-12-06T20:44:40.323Z",
+      "fetchedAt": "2026-12-07T08:38:24.701Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -5113,7 +5546,7 @@
       ],
       "kind": "news",
       "verified": "publisher-feed",
-      "fetchedAt": "2026-12-06T20:44:40.323Z",
+      "fetchedAt": "2026-12-07T08:38:24.701Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -5202,7 +5635,7 @@
       ],
       "kind": "news",
       "verified": "publisher-feed",
-      "fetchedAt": "2026-12-06T20:44:40.531Z",
+      "fetchedAt": "2026-12-07T08:38:24.970Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -5525,7 +5958,7 @@
       ],
       "kind": "news",
       "verified": "publisher-feed",
-      "fetchedAt": "2026-12-06T20:44:40.531Z",
+      "fetchedAt": "2026-12-07T08:38:24.970Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -5629,7 +6062,7 @@
       ],
       "kind": "news",
       "verified": "publisher-feed",
-      "fetchedAt": "2026-12-06T20:44:40.531Z",
+      "fetchedAt": "2026-12-07T08:38:24.970Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -5659,7 +6092,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.565Z",
+      "fetchedAt": "2026-12-07T08:38:25.126Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -5733,7 +6166,7 @@
       ],
       "kind": "news",
       "verified": "publisher-feed",
-      "fetchedAt": "2026-12-06T20:44:40.531Z",
+      "fetchedAt": "2026-12-07T08:38:24.970Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -6130,7 +6563,7 @@
       ],
       "kind": "news",
       "verified": "publisher-feed",
-      "fetchedAt": "2026-12-06T20:44:40.531Z",
+      "fetchedAt": "2026-12-07T08:38:24.970Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -6366,7 +6799,7 @@
       ],
       "kind": "news",
       "verified": "publisher-feed",
-      "fetchedAt": "2026-12-06T20:44:40.531Z",
+      "fetchedAt": "2026-12-07T08:38:24.970Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -6528,7 +6961,7 @@
       ],
       "kind": "news",
       "verified": "publisher-feed",
-      "fetchedAt": "2026-12-06T20:44:40.532Z",
+      "fetchedAt": "2026-12-07T08:38:24.970Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -6749,7 +7182,7 @@
       ],
       "kind": "news",
       "verified": "publisher-feed",
-      "fetchedAt": "2026-12-06T20:44:40.532Z",
+      "fetchedAt": "2026-12-07T08:38:24.970Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -7303,7 +7736,7 @@
       ],
       "kind": "news",
       "verified": "publisher-feed",
-      "fetchedAt": "2026-12-06T20:44:40.532Z",
+      "fetchedAt": "2026-12-07T08:38:24.970Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -7698,7 +8131,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.753Z",
+      "fetchedAt": "2026-12-07T08:38:25.347Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -7728,7 +8161,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.753Z",
+      "fetchedAt": "2026-12-07T08:38:25.347Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -10039,7 +10472,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.753Z",
+      "fetchedAt": "2026-12-07T08:38:25.347Z",
       "contentType": "promotion",
       "impact": {
         "stars": null,
@@ -10770,7 +11203,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.753Z",
+      "fetchedAt": "2026-12-07T08:38:25.347Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -14022,7 +14455,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.753Z",
+      "fetchedAt": "2026-12-07T08:38:25.347Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -14052,7 +14485,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.720Z",
+      "fetchedAt": "2026-12-07T08:38:25.242Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -17023,7 +17456,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.753Z",
+      "fetchedAt": "2026-12-07T08:38:25.347Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -17053,7 +17486,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.753Z",
+      "fetchedAt": "2026-12-07T08:38:25.347Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -24154,7 +24587,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.753Z",
+      "fetchedAt": "2026-12-07T08:38:25.347Z",
       "contentType": "promotion",
       "impact": {
         "stars": null,
@@ -31650,7 +32083,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.720Z",
+      "fetchedAt": "2026-12-07T08:38:25.242Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -32304,7 +32737,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.537Z",
+      "fetchedAt": "2026-12-07T08:38:24.976Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -35712,7 +36145,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.753Z",
+      "fetchedAt": "2026-12-07T08:38:25.347Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -35742,7 +36175,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.720Z",
+      "fetchedAt": "2026-12-07T08:38:25.242Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -36183,7 +36616,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.747Z",
+      "fetchedAt": "2026-12-07T08:38:25.258Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -39986,7 +40419,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.753Z",
+      "fetchedAt": "2026-12-07T08:38:25.347Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -40016,7 +40449,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.720Z",
+      "fetchedAt": "2026-12-07T08:38:25.242Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -46812,7 +47245,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.880Z",
+      "fetchedAt": "2026-12-07T08:38:25.584Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -46856,7 +47289,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.880Z",
+      "fetchedAt": "2026-12-07T08:38:25.584Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -48448,7 +48881,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.753Z",
+      "fetchedAt": "2026-12-07T08:38:25.347Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -48478,7 +48911,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.753Z",
+      "fetchedAt": "2026-12-07T08:38:25.347Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -48508,7 +48941,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.753Z",
+      "fetchedAt": "2026-12-07T08:38:25.347Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -49838,7 +50271,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.660Z",
+      "fetchedAt": "2026-12-07T08:38:25.117Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -52557,7 +52990,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.753Z",
+      "fetchedAt": "2026-12-07T08:38:25.347Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -53025,7 +53458,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.537Z",
+      "fetchedAt": "2026-12-07T08:38:24.976Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -60526,7 +60959,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.753Z",
+      "fetchedAt": "2026-12-07T08:38:25.347Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -60556,7 +60989,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.753Z",
+      "fetchedAt": "2026-12-07T08:38:25.347Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -72095,7 +72528,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.753Z",
+      "fetchedAt": "2026-12-07T08:38:25.347Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -73027,7 +73460,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.537Z",
+      "fetchedAt": "2026-12-07T08:38:24.976Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -76131,7 +76564,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.753Z",
+      "fetchedAt": "2026-12-07T08:38:25.347Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -81626,7 +82059,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.569Z",
+      "fetchedAt": "2026-12-07T08:38:25.130Z",
       "contentType": "news",
       "impact": {
         "stars": 5,
@@ -83674,7 +84107,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.753Z",
+      "fetchedAt": "2026-12-07T08:38:25.347Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -93154,7 +93587,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.565Z",
+      "fetchedAt": "2026-12-07T08:38:25.126Z",
       "contentType": "news",
       "impact": {
         "stars": 5,
@@ -95055,7 +95488,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.720Z",
+      "fetchedAt": "2026-12-07T08:38:25.242Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -105930,7 +106363,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.720Z",
+      "fetchedAt": "2026-12-07T08:38:25.242Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -124185,7 +124618,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.537Z",
+      "fetchedAt": "2026-12-07T08:38:24.976Z",
       "contentType": "news",
       "impact": {
         "stars": 5,
@@ -124920,7 +125353,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.880Z",
+      "fetchedAt": "2026-12-07T08:38:25.584Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -124964,7 +125397,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.880Z",
+      "fetchedAt": "2026-12-07T08:38:25.584Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -125008,7 +125441,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.880Z",
+      "fetchedAt": "2026-12-07T08:38:25.584Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -125052,7 +125485,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.880Z",
+      "fetchedAt": "2026-12-07T08:38:25.584Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -146609,7 +147042,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.720Z",
+      "fetchedAt": "2026-12-07T08:38:25.242Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -148800,7 +149233,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.880Z",
+      "fetchedAt": "2026-12-07T08:38:25.584Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -166803,7 +167236,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.720Z",
+      "fetchedAt": "2026-12-07T08:38:25.242Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -174329,7 +174762,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.569Z",
+      "fetchedAt": "2026-12-07T08:38:25.130Z",
       "contentType": "news",
       "impact": {
         "stars": 5,
@@ -176986,7 +177419,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.537Z",
+      "fetchedAt": "2026-12-07T08:38:24.976Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -183218,7 +183651,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.880Z",
+      "fetchedAt": "2026-12-07T08:38:25.584Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -197246,7 +197679,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.537Z",
+      "fetchedAt": "2026-12-07T08:38:24.976Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -207921,7 +208354,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.720Z",
+      "fetchedAt": "2026-12-07T08:38:25.242Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -209829,7 +210262,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.565Z",
+      "fetchedAt": "2026-12-07T08:38:25.126Z",
       "contentType": "news",
       "impact": {
         "stars": 5,
@@ -211612,7 +212045,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.880Z",
+      "fetchedAt": "2026-12-07T08:38:25.584Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -211700,7 +212133,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.660Z",
+      "fetchedAt": "2026-12-07T08:38:25.117Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -212925,7 +213358,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.720Z",
+      "fetchedAt": "2026-12-07T08:38:25.242Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -213756,7 +214189,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.720Z",
+      "fetchedAt": "2026-12-07T08:38:25.242Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -213844,7 +214277,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.880Z",
+      "fetchedAt": "2026-12-07T08:38:25.584Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -213945,7 +214378,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.538Z",
+      "fetchedAt": "2026-12-07T08:38:24.976Z",
       "contentType": "news",
       "impact": {
         "stars": 5,
@@ -213974,7 +214407,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.538Z",
+      "fetchedAt": "2026-12-07T08:38:24.976Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -214046,7 +214479,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.569Z",
+      "fetchedAt": "2026-12-07T08:38:25.130Z",
       "contentType": "news",
       "impact": {
         "stars": 5,
@@ -214075,7 +214508,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.720Z",
+      "fetchedAt": "2026-12-07T08:38:25.242Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -214104,7 +214537,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.720Z",
+      "fetchedAt": "2026-12-07T08:38:25.242Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -214133,7 +214566,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.720Z",
+      "fetchedAt": "2026-12-07T08:38:25.242Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -214162,7 +214595,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.565Z",
+      "fetchedAt": "2026-12-07T08:38:25.126Z",
       "contentType": "news",
       "impact": {
         "stars": 5,
@@ -214191,7 +214624,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.538Z",
+      "fetchedAt": "2026-12-07T08:38:24.976Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -214220,7 +214653,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.720Z",
+      "fetchedAt": "2026-12-07T08:38:25.242Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -214249,7 +214682,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.720Z",
+      "fetchedAt": "2026-12-07T08:38:25.242Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -214278,7 +214711,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.538Z",
+      "fetchedAt": "2026-12-07T08:38:24.976Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -214336,7 +214769,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.720Z",
+      "fetchedAt": "2026-12-07T08:38:25.242Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -214365,7 +214798,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.720Z",
+      "fetchedAt": "2026-12-07T08:38:25.242Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -214394,7 +214827,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.569Z",
+      "fetchedAt": "2026-12-07T08:38:25.130Z",
       "contentType": "news",
       "impact": {
         "stars": 5,
@@ -214423,7 +214856,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.565Z",
+      "fetchedAt": "2026-12-07T08:38:25.126Z",
       "contentType": "news",
       "impact": {
         "stars": 5,
@@ -214452,7 +214885,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.720Z",
+      "fetchedAt": "2026-12-07T08:38:25.242Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -214481,7 +214914,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.538Z",
+      "fetchedAt": "2026-12-07T08:38:24.976Z",
       "contentType": "news",
       "impact": {
         "stars": 5,
@@ -214510,7 +214943,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.720Z",
+      "fetchedAt": "2026-12-07T08:38:25.242Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -214554,7 +214987,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.538Z",
+      "fetchedAt": "2026-12-07T08:38:24.976Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -214583,7 +215016,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.569Z",
+      "fetchedAt": "2026-12-07T08:38:25.130Z",
       "contentType": "news",
       "impact": {
         "stars": 5,
@@ -214612,7 +215045,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.720Z",
+      "fetchedAt": "2026-12-07T08:38:25.242Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -214727,7 +215160,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.538Z",
+      "fetchedAt": "2026-12-07T08:38:24.977Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -214756,7 +215189,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.720Z",
+      "fetchedAt": "2026-12-07T08:38:25.242Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -214800,7 +215233,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.538Z",
+      "fetchedAt": "2026-12-07T08:38:24.977Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -214872,7 +215305,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.565Z",
+      "fetchedAt": "2026-12-07T08:38:25.126Z",
       "contentType": "news",
       "impact": {
         "stars": 5,
@@ -214901,7 +215334,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.720Z",
+      "fetchedAt": "2026-12-07T08:38:25.242Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -215074,7 +215507,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.720Z",
+      "fetchedAt": "2026-12-07T08:38:25.242Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -215103,7 +215536,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.538Z",
+      "fetchedAt": "2026-12-07T08:38:24.977Z",
       "contentType": "news",
       "impact": {
         "stars": 5,
@@ -215161,7 +215594,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.569Z",
+      "fetchedAt": "2026-12-07T08:38:25.130Z",
       "contentType": "news",
       "impact": {
         "stars": 5,
@@ -215190,7 +215623,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.565Z",
+      "fetchedAt": "2026-12-07T08:38:25.126Z",
       "contentType": "news",
       "impact": {
         "stars": 5,
@@ -215264,49 +215697,22 @@
       "assets": [],
       "titleZh": "美國聯準會公布 2026 年 4 月 28 至 29 日政策會議紀錄",
       "translationStatus": "translated"
-    },
+    }
+  ],
+  "pendingNews": [
     {
-      "id": "5f83512383be1e0ecea3",
-      "title": "CPI for all items rises 0.6% in April; shelter and gasoline up",
-      "link": "https://www.bls.gov/news.release/archives/cpi_05122026.htm",
-      "publishedAt": "2026-05-12T12:30:00.000Z",
-      "source": "U.S. BLS · CPI",
-      "sourceId": "bls-cpi",
+      "id": "d4e2bf3cb8be84d66cd3",
+      "title": "无需硬分叉，比特币现金主网部署完整后量子密码学方案",
+      "link": "https://www.odaily.news/zh-CN/newsflash/543691",
+      "publishedAt": "2026-12-07T07:04:27.000Z",
+      "source": "Odaily 星球日報",
+      "sourceId": "odaily",
       "markets": [
         "crypto"
       ],
       "kind": "news",
-      "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.569Z",
-      "contentType": "news",
-      "impact": {
-        "stars": 5,
-        "impactImportance": 5,
-        "reason": "美國官方消費者物價指數發布；星級只表示事件類別的重要性，不表示多空或結果",
-        "ruleVersion": "official-release-category-v1",
-        "evidence": "https://www.bls.gov/news.release/archives/cpi_05122026.htm",
-        "sourceConfidence": "official-source",
-        "analysisConfidence": null,
-        "direction": null,
-        "sourceId": "bls-cpi"
-      },
-      "assets": [],
-      "titleZh": "4 月整體消費者物價指數上升 0.6%；居住成本與汽油價格上漲",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "fbddc555f2a12d38fbe8",
-      "title": "Clear Signing: Making Transaction Approvals Safer on Ethereum",
-      "link": "https://blog.ethereum.org/en/2026/05/12/clear-signing-announcement",
-      "publishedAt": "2026-05-12T00:00:00.000Z",
-      "source": "Ethereum Foundation",
-      "sourceId": "ethereum",
-      "markets": [
-        "crypto"
-      ],
-      "kind": "news",
-      "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.720Z",
+      "verified": "publisher-feed",
+      "fetchedAt": "2026-12-07T08:38:25.810Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -215314,243 +215720,10 @@
         "reason": "尚未評估；標題不足以判定影響力",
         "ruleVersion": "unassessed-v1",
         "evidence": null,
-        "sourceConfidence": "official-source",
+        "sourceConfidence": null,
         "analysisConfidence": null,
         "direction": null,
-        "sourceId": "ethereum"
-      },
-      "assets": [
-        {
-          "id": "crypto:ethereum",
-          "market": "crypto",
-          "symbol": "ETH",
-          "name": "以太坊",
-          "aliases": [
-            "Ethereum",
-            "以太幣",
-            "以太币",
-            "ethereum"
-          ],
-          "projectId": "ethereum",
-          "venueSymbol": "ETHUSDT"
-        }
-      ],
-      "titleZh": "清晰簽署：讓以太坊交易授權更安全",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "d36831204140ca96bbd6",
-      "title": "Protocol Cluster Updates: May 2026",
-      "link": "https://blog.ethereum.org/en/2026/05/11/protocol-update-may-26",
-      "publishedAt": "2026-05-11T00:00:00.000Z",
-      "source": "Ethereum Foundation",
-      "sourceId": "ethereum",
-      "markets": [
-        "crypto"
-      ],
-      "kind": "news",
-      "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.720Z",
-      "contentType": "news",
-      "impact": {
-        "stars": null,
-        "impactImportance": null,
-        "reason": "尚未評估；標題不足以判定影響力",
-        "ruleVersion": "unassessed-v1",
-        "evidence": null,
-        "sourceConfidence": "official-source",
-        "analysisConfidence": null,
-        "direction": null,
-        "sourceId": "ethereum"
-      },
-      "assets": [],
-      "titleZh": "以太坊協定團隊更新：2026 年 5 月",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "ecd1a6416310e6f192c8",
-      "title": "Payroll employment edges up by 115,000 in April; unemployment rate unchanged at 4.3%",
-      "link": "https://www.bls.gov/news.release/archives/empsit_05082026.htm",
-      "publishedAt": "2026-05-08T12:30:00.000Z",
-      "source": "U.S. BLS · Employment",
-      "sourceId": "bls-jobs",
-      "markets": [
-        "crypto"
-      ],
-      "kind": "news",
-      "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.565Z",
-      "contentType": "news",
-      "impact": {
-        "stars": 5,
-        "impactImportance": 5,
-        "reason": "美國官方就業報告發布；星級只表示事件類別的重要性，不表示多空或結果",
-        "ruleVersion": "official-release-category-v1",
-        "evidence": "https://www.bls.gov/news.release/archives/empsit_05082026.htm",
-        "sourceConfidence": "official-source",
-        "analysisConfidence": null,
-        "direction": null,
-        "sourceId": "bls-jobs"
-      },
-      "assets": [],
-      "titleZh": "4 月非農就業小幅增加 11.5 萬人；失業率維持 4.3%",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "5724c7a2322c4c9c546b",
-      "title": "Soldøgn Interop Recap ☀️",
-      "link": "https://blog.ethereum.org/en/2026/05/02/soldogn-interop-recap",
-      "publishedAt": "2026-05-02T00:00:00.000Z",
-      "source": "Ethereum Foundation",
-      "sourceId": "ethereum",
-      "markets": [
-        "crypto"
-      ],
-      "kind": "news",
-      "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.720Z",
-      "contentType": "news",
-      "impact": {
-        "stars": null,
-        "impactImportance": null,
-        "reason": "尚未評估；標題不足以判定影響力",
-        "ruleVersion": "unassessed-v1",
-        "evidence": null,
-        "sourceConfidence": "official-source",
-        "analysisConfidence": null,
-        "direction": null,
-        "sourceId": "ethereum"
-      },
-      "assets": [],
-      "titleZh": "Soldøgn 互通性活動回顧",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "181df2ba6aaefb4cf764",
-      "title": "Announcing Cohort 7 of the Ethereum Protocol Fellowship",
-      "link": "https://blog.ethereum.org/en/2026/04/30/epf-7",
-      "publishedAt": "2026-04-30T00:00:00.000Z",
-      "source": "Ethereum Foundation",
-      "sourceId": "ethereum",
-      "markets": [
-        "crypto"
-      ],
-      "kind": "news",
-      "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.720Z",
-      "contentType": "news",
-      "impact": {
-        "stars": null,
-        "impactImportance": null,
-        "reason": "尚未評估；標題不足以判定影響力",
-        "ruleVersion": "unassessed-v1",
-        "evidence": null,
-        "sourceConfidence": "official-source",
-        "analysisConfidence": null,
-        "direction": null,
-        "sourceId": "ethereum"
-      },
-      "assets": [
-        {
-          "id": "crypto:ethereum",
-          "market": "crypto",
-          "symbol": "ETH",
-          "name": "以太坊",
-          "aliases": [
-            "Ethereum",
-            "以太幣",
-            "以太币",
-            "ethereum"
-          ],
-          "projectId": "ethereum",
-          "venueSymbol": "ETHUSDT"
-        }
-      ],
-      "titleZh": "以太坊協定研習計畫第 7 期正式公布",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "cd22c1d43e70bea1bd8f",
-      "title": "Federal Reserve issues FOMC statement",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260429a.htm",
-      "publishedAt": "2026-04-29T18:00:00.000Z",
-      "source": "Federal Reserve",
-      "sourceId": "fed",
-      "markets": [
-        "crypto"
-      ],
-      "kind": "news",
-      "verified": "official-source",
-      "fetchedAt": "2026-10-28T13:14:43.353Z",
-      "contentType": "news",
-      "impact": {
-        "stars": 5,
-        "impactImportance": 5,
-        "reason": "美國聯準會政策決議聲明；星級只表示事件類別的重要性，不表示多空或結果",
-        "ruleVersion": "official-release-category-v1",
-        "evidence": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260429a.htm",
-        "sourceConfidence": "official-source",
-        "analysisConfidence": null,
-        "direction": null,
-        "sourceId": "fed"
-      },
-      "assets": [],
-      "titleZh": "美國聯準會發布聯邦公開市場委員會聲明",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "bc435490e21c2fd3b423",
-      "title": "Allocation Update - Q1 2026",
-      "link": "https://blog.ethereum.org/en/2026/04/29/allocation-q1-26",
-      "publishedAt": "2026-04-29T00:00:00.000Z",
-      "source": "Ethereum Foundation",
-      "sourceId": "ethereum",
-      "markets": [
-        "crypto"
-      ],
-      "kind": "news",
-      "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.720Z",
-      "contentType": "news",
-      "impact": {
-        "stars": null,
-        "impactImportance": null,
-        "reason": "尚未評估；標題不足以判定影響力",
-        "ruleVersion": "unassessed-v1",
-        "evidence": null,
-        "sourceConfidence": "official-source",
-        "analysisConfidence": null,
-        "direction": null,
-        "sourceId": "ethereum"
-      },
-      "assets": [],
-      "titleZh": "以太坊基金會資助配置更新：2026 年第 1 季",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "a46dc294baf611be08c9",
-      "title": "v27-final: Bitcoin Core 27.x Final",
-      "link": "https://github.com/bitcoin/bitcoin/releases/tag/v27-final",
-      "publishedAt": "2026-04-22T01:06:45.000Z",
-      "source": "Bitcoin Core",
-      "sourceId": "bitcoin-core",
-      "markets": [
-        "crypto"
-      ],
-      "kind": "news",
-      "verified": "official-source",
-      "fetchedAt": "2026-10-11T22:09:02.272Z",
-      "contentType": "news",
-      "impact": {
-        "stars": null,
-        "impactImportance": null,
-        "reason": "尚未評估；標題不足以判定影響力",
-        "ruleVersion": "unassessed-v1",
-        "evidence": null,
-        "sourceConfidence": "official-source",
-        "analysisConfidence": null,
-        "direction": null,
-        "sourceId": "bitcoin-core"
+        "sourceId": "odaily"
       },
       "assets": [
         {
@@ -215567,22 +215740,58 @@
           "venueSymbol": "BTCUSDT"
         }
       ],
-      "titleZh": "比特幣核心 27.x 最終版本發布",
-      "translationStatus": "translated"
+      "titleZh": null,
+      "translationStatus": "pending"
     },
     {
-      "id": "cadc4cebd433e5d3c896",
-      "title": "ETH Rangers Program Recap",
-      "link": "https://blog.ethereum.org/en/2026/04/16/eth-rangers-recap",
-      "publishedAt": "2026-04-16T00:00:00.000Z",
-      "source": "Ethereum Foundation",
-      "sourceId": "ethereum",
+      "id": "5b2f47eef0f43d60cbb1",
+      "title": "Bitget 现货跟单已支持 rMUR/USDT",
+      "link": "https://www.bitget.com/zh-CN/support/articles/12560603902486",
+      "publishedAt": "2026-12-07T06:36:00.226Z",
+      "source": "Bitget 官方公告",
+      "sourceId": "bitget",
       "markets": [
         "crypto"
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.720Z",
+      "fetchedAt": "2026-12-07T08:38:24.541Z",
+      "contentType": "news",
+      "impact": {
+        "stars": null,
+        "ruleVersion": "unassessed-v1",
+        "reason": "官方公告，未評估影響力"
+      },
+      "assets": [
+        {
+          "id": "crypto:tether",
+          "market": "crypto",
+          "symbol": "USDT",
+          "name": "Tether",
+          "aliases": [
+            "泰達幣",
+            "tether"
+          ],
+          "projectId": "tether",
+          "venueSymbol": null
+        }
+      ],
+      "titleZh": null,
+      "translationStatus": "pending"
+    },
+    {
+      "id": "98e930aef893d53eb599",
+      "title": "BN254 explained: What Ethereum’s warning means for crypto",
+      "link": "https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-07T06:00:11.000Z",
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "markets": [
+        "crypto"
+      ],
+      "kind": "news",
+      "verified": "publisher-feed",
+      "fetchedAt": "2026-12-07T08:38:24.969Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -215590,10 +215799,10 @@
         "reason": "尚未評估；標題不足以判定影響力",
         "ruleVersion": "unassessed-v1",
         "evidence": null,
-        "sourceConfidence": "official-source",
+        "sourceConfidence": null,
         "analysisConfidence": null,
         "direction": null,
-        "sourceId": "ethereum"
+        "sourceId": "cointelegraph"
       },
       "assets": [
         {
@@ -215611,178 +215820,142 @@
           "venueSymbol": "ETHUSDT"
         }
       ],
-      "titleZh": "以太坊守護者計畫回顧",
-      "translationStatus": "translated"
+      "titleZh": null,
+      "translationStatus": "pending"
     },
     {
-      "id": "d439f60f33e134ffbed6",
-      "title": "Minutes of the Board’s discount rate meetings on February 9 and March 18, 2026",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260414a.htm",
-      "publishedAt": "2026-04-14T18:00:00.000Z",
-      "source": "Federal Reserve",
-      "sourceId": "fed",
+      "id": "3d1d6a8c0b830cbd1e5a",
+      "title": "【重要】Bitget 统一账户暂停部分保证金和借贷功能的公告",
+      "link": "https://www.bitget.com/zh-CN/support/articles/12560603902465",
+      "publishedAt": "2026-12-07T05:42:23.000Z",
+      "source": "Bitget 官方公告",
+      "sourceId": "bitget",
       "markets": [
         "crypto"
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-10-13T14:24:49.553Z",
+      "fetchedAt": "2026-12-07T08:38:24.541Z",
       "contentType": "news",
       "impact": {
         "stars": null,
-        "impactImportance": null,
-        "reason": "尚未評估；標題不足以判定影響力",
         "ruleVersion": "unassessed-v1",
-        "evidence": null,
-        "sourceConfidence": "official-source",
-        "analysisConfidence": null,
-        "direction": null,
-        "sourceId": "fed"
+        "reason": "官方公告，未評估影響力"
       },
       "assets": [],
-      "titleZh": "美國聯準會公布 2026 年 2 月 9 日及 3 月 18 日貼現率會議紀錄",
-      "translationStatus": "translated"
+      "titleZh": null,
+      "translationStatus": "pending"
     },
     {
-      "id": "5f546ec9842ae0a75165",
-      "title": "CPI for all items rises 0.9% in March; gasoline up",
-      "link": "https://www.bls.gov/news.release/archives/cpi_04102026.htm",
-      "publishedAt": "2026-04-10T12:30:00.000Z",
-      "source": "U.S. BLS · CPI",
-      "sourceId": "bls-cpi",
+      "id": "edefd4de704c0e9802cf",
+      "title": "Bitget 现货跟单已支持2个交易对",
+      "link": "https://www.bitget.com/zh-CN/support/articles/12560603902463",
+      "publishedAt": "2026-12-07T05:36:00.151Z",
+      "source": "Bitget 官方公告",
+      "sourceId": "bitget",
       "markets": [
         "crypto"
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.569Z",
-      "contentType": "news",
-      "impact": {
-        "stars": 5,
-        "impactImportance": 5,
-        "reason": "美國官方消費者物價指數發布；星級只表示事件類別的重要性，不表示多空或結果",
-        "ruleVersion": "official-release-category-v1",
-        "evidence": "https://www.bls.gov/news.release/archives/cpi_04102026.htm",
-        "sourceConfidence": "official-source",
-        "analysisConfidence": null,
-        "direction": null,
-        "sourceId": "bls-cpi"
-      },
-      "assets": [],
-      "titleZh": "3 月整體消費者物價指數上升 0.9%；汽油價格上漲",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "84edff943f27583beb32",
-      "title": "Checkpoint #9: Apr 2026",
-      "link": "https://blog.ethereum.org/en/2026/04/10/checkpoint-9",
-      "publishedAt": "2026-04-10T00:00:00.000Z",
-      "source": "Ethereum Foundation",
-      "sourceId": "ethereum",
-      "markets": [
-        "crypto"
-      ],
-      "kind": "news",
-      "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.720Z",
+      "fetchedAt": "2026-12-07T08:38:24.541Z",
       "contentType": "news",
       "impact": {
         "stars": null,
-        "impactImportance": null,
-        "reason": "尚未評估；標題不足以判定影響力",
         "ruleVersion": "unassessed-v1",
-        "evidence": null,
-        "sourceConfidence": "official-source",
-        "analysisConfidence": null,
-        "direction": null,
-        "sourceId": "ethereum"
+        "reason": "官方公告，未評估影響力"
       },
       "assets": [],
-      "titleZh": "以太坊進度檢視第 9 期：2026 年 4 月",
-      "translationStatus": "translated"
+      "titleZh": null,
+      "translationStatus": "pending"
     },
     {
-      "id": "af987b39b0d986ed4a5f",
-      "title": "Minutes of the Federal Open Market Committee, March 17–18, 2026",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260408a.htm",
-      "publishedAt": "2026-04-08T18:00:00.000Z",
-      "source": "Federal Reserve",
-      "sourceId": "fed",
+      "id": "46809a8adaff060f1afc",
+      "title": "Bitget 现货跟单已支持6个交易对",
+      "link": "https://www.bitget.com/zh-CN/support/articles/12560603902405",
+      "publishedAt": "2026-12-07T04:36:00.632Z",
+      "source": "Bitget 官方公告",
+      "sourceId": "bitget",
       "markets": [
         "crypto"
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-10-07T12:46:46.127Z",
+      "fetchedAt": "2026-12-07T08:38:24.541Z",
       "contentType": "news",
       "impact": {
         "stars": null,
-        "impactImportance": null,
-        "reason": "尚未評估；標題不足以判定影響力",
         "ruleVersion": "unassessed-v1",
-        "evidence": null,
-        "sourceConfidence": "official-source",
-        "analysisConfidence": null,
-        "direction": null,
-        "sourceId": "fed"
+        "reason": "官方公告，未評估影響力"
       },
       "assets": [],
-      "titleZh": "美國聯準會公布 2026 年 3 月 17 至 18 日政策會議紀錄",
-      "translationStatus": "translated"
+      "titleZh": null,
+      "translationStatus": "pending"
     },
     {
-      "id": "9fd408d0d217d58a5153",
-      "title": "Payroll employment increases by 178,000 in March; unemployment rate changes little at 4.3%",
-      "link": "https://www.bls.gov/news.release/archives/empsit_04032026.htm",
-      "publishedAt": "2026-04-03T12:30:00.000Z",
-      "source": "U.S. BLS · Employment",
-      "sourceId": "bls-jobs",
+      "id": "bf4a237ab137c71b74e4",
+      "title": "Bitget 关于恢复 USDC - Optimism 提币的公告",
+      "link": "https://www.bitget.com/zh-CN/support/articles/12560603902403",
+      "publishedAt": "2026-12-07T04:18:55.096Z",
+      "source": "Bitget 官方公告",
+      "sourceId": "bitget",
       "markets": [
         "crypto"
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.565Z",
-      "contentType": "news",
-      "impact": {
-        "stars": 5,
-        "impactImportance": 5,
-        "reason": "美國官方就業報告發布；星級只表示事件類別的重要性，不表示多空或結果",
-        "ruleVersion": "official-release-category-v1",
-        "evidence": "https://www.bls.gov/news.release/archives/empsit_04032026.htm",
-        "sourceConfidence": "official-source",
-        "analysisConfidence": null,
-        "direction": null,
-        "sourceId": "bls-jobs"
-      },
-      "assets": [],
-      "titleZh": "3 月非農就業增加 17.8 萬人；失業率變動不大，為 4.3%",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "d1d11e69b5da2bf0f04e",
-      "title": "How L1 and L2s can build the strongest possible Ethereum",
-      "link": "https://blog.ethereum.org/en/2026/03/23/l1-l2-ethereum",
-      "publishedAt": "2026-03-23T00:00:00.000Z",
-      "source": "Ethereum Foundation",
-      "sourceId": "ethereum",
-      "markets": [
-        "crypto"
-      ],
-      "kind": "news",
-      "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.720Z",
+      "fetchedAt": "2026-12-07T08:38:24.541Z",
       "contentType": "news",
       "impact": {
         "stars": null,
-        "impactImportance": null,
-        "reason": "尚未評估；標題不足以判定影響力",
         "ruleVersion": "unassessed-v1",
-        "evidence": null,
-        "sourceConfidence": "official-source",
-        "analysisConfidence": null,
-        "direction": null,
-        "sourceId": "ethereum"
+        "reason": "官方公告，未評估影響力"
+      },
+      "assets": [
+        {
+          "id": "crypto:optimism",
+          "market": "crypto",
+          "symbol": "OP",
+          "name": "Optimism",
+          "aliases": [
+            "optimism"
+          ],
+          "projectId": "optimism",
+          "venueSymbol": "OPUSDT"
+        },
+        {
+          "id": "crypto:usd-coin",
+          "market": "crypto",
+          "symbol": "USDC",
+          "name": "USD Coin",
+          "aliases": [
+            "usd-coin"
+          ],
+          "projectId": "usd-coin",
+          "venueSymbol": null
+        }
+      ],
+      "titleZh": null,
+      "translationStatus": "pending"
+    },
+    {
+      "id": "fb1fabec61e5bd94f994",
+      "title": "Bitget 关于恢复 FF - Ethereum 提币的公告",
+      "link": "https://www.bitget.com/zh-CN/support/articles/12560603902401",
+      "publishedAt": "2026-12-07T04:13:25.088Z",
+      "source": "Bitget 官方公告",
+      "sourceId": "bitget",
+      "markets": [
+        "crypto"
+      ],
+      "kind": "news",
+      "verified": "official-source",
+      "fetchedAt": "2026-12-07T08:38:24.541Z",
+      "contentType": "news",
+      "impact": {
+        "stars": null,
+        "ruleVersion": "unassessed-v1",
+        "reason": "官方公告，未評估影響力"
       },
       "assets": [
         {
@@ -215800,22 +215973,58 @@
           "venueSymbol": "ETHUSDT"
         }
       ],
-      "titleZh": "第一層與第二層網路如何攜手打造更強大的以太坊",
-      "translationStatus": "translated"
+      "titleZh": null,
+      "translationStatus": "pending"
     },
     {
-      "id": "34a28f5df03584fb309f",
-      "title": "The Promise of Ethereum: Introducing the EF Mandate",
-      "link": "https://blog.ethereum.org/en/2026/03/13/ef-mandate",
-      "publishedAt": "2026-03-13T00:00:00.000Z",
-      "source": "Ethereum Foundation",
-      "sourceId": "ethereum",
+      "id": "a5613c907644c6985272",
+      "title": "Bitget 关于恢复 USDT - The Open Network 提币的公告",
+      "link": "https://www.bitget.com/zh-CN/support/articles/12560603902400",
+      "publishedAt": "2026-12-07T04:12:50.062Z",
+      "source": "Bitget 官方公告",
+      "sourceId": "bitget",
       "markets": [
         "crypto"
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.720Z",
+      "fetchedAt": "2026-12-07T08:38:24.541Z",
+      "contentType": "news",
+      "impact": {
+        "stars": null,
+        "ruleVersion": "unassessed-v1",
+        "reason": "官方公告，未評估影響力"
+      },
+      "assets": [
+        {
+          "id": "crypto:tether",
+          "market": "crypto",
+          "symbol": "USDT",
+          "name": "Tether",
+          "aliases": [
+            "泰達幣",
+            "tether"
+          ],
+          "projectId": "tether",
+          "venueSymbol": null
+        }
+      ],
+      "titleZh": null,
+      "translationStatus": "pending"
+    },
+    {
+      "id": "12e9af290213417aec91",
+      "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
+      "link": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-07T00:57:00.000Z",
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "markets": [
+        "crypto"
+      ],
+      "kind": "news",
+      "verified": "publisher-feed",
+      "fetchedAt": "2026-12-07T08:38:24.969Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -215823,10 +216032,198 @@
         "reason": "尚未評估；標題不足以判定影響力",
         "ruleVersion": "unassessed-v1",
         "evidence": null,
-        "sourceConfidence": "official-source",
+        "sourceConfidence": null,
         "analysisConfidence": null,
         "direction": null,
-        "sourceId": "ethereum"
+        "sourceId": "cointelegraph"
+      },
+      "assets": [],
+      "titleZh": null,
+      "translationStatus": "pending"
+    },
+    {
+      "id": "37e62c71d445c43579e8",
+      "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
+      "link": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-06T23:49:31.000Z",
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "markets": [
+        "crypto"
+      ],
+      "kind": "news",
+      "verified": "publisher-feed",
+      "fetchedAt": "2026-12-07T08:38:24.969Z",
+      "contentType": "news",
+      "impact": {
+        "stars": null,
+        "impactImportance": null,
+        "reason": "尚未評估；標題不足以判定影響力",
+        "ruleVersion": "unassessed-v1",
+        "evidence": null,
+        "sourceConfidence": null,
+        "analysisConfidence": null,
+        "direction": null,
+        "sourceId": "cointelegraph"
+      },
+      "assets": [],
+      "titleZh": null,
+      "translationStatus": "pending"
+    },
+    {
+      "id": "7301da982e0469e60a48",
+      "title": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
+      "link": "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-06T23:18:18.000Z",
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "markets": [
+        "crypto"
+      ],
+      "kind": "news",
+      "verified": "publisher-feed",
+      "fetchedAt": "2026-12-07T08:38:24.969Z",
+      "contentType": "news",
+      "impact": {
+        "stars": null,
+        "impactImportance": null,
+        "reason": "尚未評估；標題不足以判定影響力",
+        "ruleVersion": "unassessed-v1",
+        "evidence": null,
+        "sourceConfidence": null,
+        "analysisConfidence": null,
+        "direction": null,
+        "sourceId": "cointelegraph"
+      },
+      "assets": [],
+      "titleZh": null,
+      "translationStatus": "pending"
+    },
+    {
+      "id": "f9bd86f7bc06217c0c84",
+      "title": "Saylor says Bitcoin remains secure against quantum threats, hints at Strategy BTC purchase",
+      "link": "https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824",
+      "publishedAt": "2026-12-06T22:39:01.000Z",
+      "source": "The Block",
+      "sourceId": "theblock",
+      "markets": [
+        "crypto"
+      ],
+      "kind": "news",
+      "verified": "publisher-feed",
+      "fetchedAt": "2026-12-07T08:38:24.699Z",
+      "contentType": "news",
+      "impact": {
+        "stars": null,
+        "impactImportance": null,
+        "reason": "尚未評估；標題不足以判定影響力",
+        "ruleVersion": "unassessed-v1",
+        "evidence": null,
+        "sourceConfidence": null,
+        "analysisConfidence": null,
+        "direction": null,
+        "sourceId": "theblock"
+      },
+      "assets": [
+        {
+          "id": "crypto:bitcoin",
+          "market": "crypto",
+          "symbol": "BTC",
+          "name": "比特幣",
+          "aliases": [
+            "Bitcoin",
+            "比特币",
+            "bitcoin"
+          ],
+          "projectId": "bitcoin",
+          "venueSymbol": "BTCUSDT"
+        }
+      ],
+      "titleZh": null,
+      "translationStatus": "pending"
+    },
+    {
+      "id": "54723c2e39257a6c46df",
+      "title": "Kraken clears a federal hurdle to offer fund managers a second US custody option",
+      "link": "https://cryptoslate.com/kraken-clears-a-federal-hurdle-to-offer-fund-managers-a-second-us-custody-option/",
+      "publishedAt": "2026-12-06T22:10:21.000Z",
+      "source": "CryptoSlate",
+      "sourceId": "cryptoslate",
+      "markets": [
+        "crypto"
+      ],
+      "kind": "news",
+      "verified": "publisher-feed",
+      "fetchedAt": "2026-12-07T08:38:24.743Z",
+      "contentType": "news",
+      "impact": {
+        "stars": null,
+        "impactImportance": null,
+        "reason": "尚未評估；標題不足以判定影響力",
+        "ruleVersion": "unassessed-v1",
+        "evidence": null,
+        "sourceConfidence": null,
+        "analysisConfidence": null,
+        "direction": null,
+        "sourceId": "cryptoslate"
+      },
+      "assets": [],
+      "titleZh": null,
+      "translationStatus": "pending"
+    },
+    {
+      "id": "49ff5c26de5a0b382f4b",
+      "title": "NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters",
+      "link": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
+      "publishedAt": "2026-12-06T21:53:21.000Z",
+      "source": "The Block",
+      "sourceId": "theblock",
+      "markets": [
+        "crypto"
+      ],
+      "kind": "news",
+      "verified": "publisher-feed",
+      "fetchedAt": "2026-12-07T08:38:24.699Z",
+      "contentType": "news",
+      "impact": {
+        "stars": null,
+        "impactImportance": null,
+        "reason": "尚未評估；標題不足以判定影響力",
+        "ruleVersion": "unassessed-v1",
+        "evidence": null,
+        "sourceConfidence": null,
+        "analysisConfidence": null,
+        "direction": null,
+        "sourceId": "theblock"
+      },
+      "assets": [],
+      "titleZh": null,
+      "translationStatus": "pending"
+    },
+    {
+      "id": "5772b5d354079a4eb5ab",
+      "title": "Base’s quantum-security plan puts wallet signatures and Ethereum withdrawals on separate timelines",
+      "link": "https://cryptoslate.com/bases-quantum-security-plan-puts-wallet-signatures-and-ethereum-withdrawals-on-separate-timelines/",
+      "publishedAt": "2026-12-06T21:10:09.000Z",
+      "source": "CryptoSlate",
+      "sourceId": "cryptoslate",
+      "markets": [
+        "crypto"
+      ],
+      "kind": "news",
+      "verified": "publisher-feed",
+      "fetchedAt": "2026-12-07T08:38:24.743Z",
+      "contentType": "news",
+      "impact": {
+        "stars": null,
+        "impactImportance": null,
+        "reason": "尚未評估；標題不足以判定影響力",
+        "ruleVersion": "unassessed-v1",
+        "evidence": null,
+        "sourceConfidence": null,
+        "analysisConfidence": null,
+        "direction": null,
+        "sourceId": "cryptoslate"
       },
       "assets": [
         {
@@ -215844,331 +216241,9 @@
           "venueSymbol": "ETHUSDT"
         }
       ],
-      "titleZh": "以太坊的承諾：介紹以太坊基金會使命",
-      "translationStatus": "translated"
+      "titleZh": null,
+      "translationStatus": "pending"
     },
-    {
-      "id": "a10cd21d554c84081f04",
-      "title": "CPI for all items rises 0.3% in February; shelter up",
-      "link": "https://www.bls.gov/news.release/archives/cpi_03112026.htm",
-      "publishedAt": "2026-03-11T12:30:00.000Z",
-      "source": "U.S. BLS · CPI",
-      "sourceId": "bls-cpi",
-      "markets": [
-        "crypto"
-      ],
-      "kind": "news",
-      "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.569Z",
-      "contentType": "news",
-      "impact": {
-        "stars": 5,
-        "impactImportance": 5,
-        "reason": "美國官方消費者物價指數發布；星級只表示事件類別的重要性，不表示多空或結果",
-        "ruleVersion": "official-release-category-v1",
-        "evidence": "https://www.bls.gov/news.release/archives/cpi_03112026.htm",
-        "sourceConfidence": "official-source",
-        "analysisConfidence": null,
-        "direction": null,
-        "sourceId": "bls-cpi"
-      },
-      "assets": [],
-      "titleZh": "2 月整體消費者物價指數上升 0.3%；居住成本上漲",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "fd81bc5af8982ee25a47",
-      "title": "Payroll employment edges down 92,000 in February; unemployment rate changes little at 4.4%",
-      "link": "https://www.bls.gov/news.release/archives/empsit_03062026.htm",
-      "publishedAt": "2026-03-06T13:30:00.000Z",
-      "source": "U.S. BLS · Employment",
-      "sourceId": "bls-jobs",
-      "markets": [
-        "crypto"
-      ],
-      "kind": "news",
-      "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.565Z",
-      "contentType": "news",
-      "impact": {
-        "stars": 5,
-        "impactImportance": 5,
-        "reason": "美國官方就業報告發布；星級只表示事件類別的重要性，不表示多空或結果",
-        "ruleVersion": "official-release-category-v1",
-        "evidence": "https://www.bls.gov/news.release/archives/empsit_03062026.htm",
-        "sourceConfidence": "official-source",
-        "analysisConfidence": null,
-        "direction": null,
-        "sourceId": "bls-jobs"
-      },
-      "assets": [],
-      "titleZh": "2 月非農就業小幅減少 9.2 萬人；失業率變動不大，為 4.4%",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "d8cd7420c5781f3c10f6",
-      "title": "This Is Fine (Until the Grant Runs Out)",
-      "link": "https://blog.ethereum.org/en/2026/02/27/project-odin",
-      "publishedAt": "2026-02-27T00:00:00.000Z",
-      "source": "Ethereum Foundation",
-      "sourceId": "ethereum",
-      "markets": [
-        "crypto"
-      ],
-      "kind": "news",
-      "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.720Z",
-      "contentType": "news",
-      "impact": {
-        "stars": null,
-        "impactImportance": null,
-        "reason": "尚未評估；標題不足以判定影響力",
-        "ruleVersion": "unassessed-v1",
-        "evidence": null,
-        "sourceConfidence": "official-source",
-        "analysisConfidence": null,
-        "direction": null,
-        "sourceId": "ethereum"
-      },
-      "assets": [],
-      "titleZh": "看似一切安好，直到補助用完",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "f0bf85ce98e4ca6c4cd6",
-      "title": "Treasury Staking Initiative",
-      "link": "https://blog.ethereum.org/en/2026/02/24/staking",
-      "publishedAt": "2026-02-24T00:00:00.000Z",
-      "source": "Ethereum Foundation",
-      "sourceId": "ethereum",
-      "markets": [
-        "crypto"
-      ],
-      "kind": "news",
-      "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.720Z",
-      "contentType": "news",
-      "impact": {
-        "stars": null,
-        "impactImportance": null,
-        "reason": "尚未評估；標題不足以判定影響力",
-        "ruleVersion": "unassessed-v1",
-        "evidence": null,
-        "sourceConfidence": "official-source",
-        "analysisConfidence": null,
-        "direction": null,
-        "sourceId": "ethereum"
-      },
-      "assets": [],
-      "titleZh": "以太坊基金會財庫質押計畫",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "0fdb974b911a5f5a0d8f",
-      "title": "The Ethereum Foundation's Commitment to DeFi",
-      "link": "https://blog.ethereum.org/en/2026/02/23/commitment-to-defi",
-      "publishedAt": "2026-02-23T00:00:00.000Z",
-      "source": "Ethereum Foundation",
-      "sourceId": "ethereum",
-      "markets": [
-        "crypto"
-      ],
-      "kind": "news",
-      "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.720Z",
-      "contentType": "news",
-      "impact": {
-        "stars": null,
-        "impactImportance": null,
-        "reason": "尚未評估；標題不足以判定影響力",
-        "ruleVersion": "unassessed-v1",
-        "evidence": null,
-        "sourceConfidence": "official-source",
-        "analysisConfidence": null,
-        "direction": null,
-        "sourceId": "ethereum"
-      },
-      "assets": [
-        {
-          "id": "crypto:ethereum",
-          "market": "crypto",
-          "symbol": "ETH",
-          "name": "以太坊",
-          "aliases": [
-            "Ethereum",
-            "以太幣",
-            "以太币",
-            "ethereum"
-          ],
-          "projectId": "ethereum",
-          "venueSymbol": "ETHUSDT"
-        }
-      ],
-      "titleZh": "以太坊基金會對去中心化金融的承諾",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "0eab2a7fb5e7bfb55784",
-      "title": "Protocol Priorities Update for 2026",
-      "link": "https://blog.ethereum.org/en/2026/02/18/protocol-priorities-update-2026",
-      "publishedAt": "2026-02-18T00:00:00.000Z",
-      "source": "Ethereum Foundation",
-      "sourceId": "ethereum",
-      "markets": [
-        "crypto"
-      ],
-      "kind": "news",
-      "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.720Z",
-      "contentType": "news",
-      "impact": {
-        "stars": null,
-        "impactImportance": null,
-        "reason": "尚未評估；標題不足以判定影響力",
-        "ruleVersion": "unassessed-v1",
-        "evidence": null,
-        "sourceConfidence": "official-source",
-        "analysisConfidence": null,
-        "direction": null,
-        "sourceId": "ethereum"
-      },
-      "assets": [],
-      "titleZh": "2026 年以太坊協定優先事項更新",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "eb7c24d699c249737b44",
-      "title": "Announcing the Platform Team at EF",
-      "link": "https://blog.ethereum.org/en/2026/02/17/platform",
-      "publishedAt": "2026-02-17T00:00:00.000Z",
-      "source": "Ethereum Foundation",
-      "sourceId": "ethereum",
-      "markets": [
-        "crypto"
-      ],
-      "kind": "news",
-      "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.720Z",
-      "contentType": "news",
-      "impact": {
-        "stars": null,
-        "impactImportance": null,
-        "reason": "尚未評估；標題不足以判定影響力",
-        "ruleVersion": "unassessed-v1",
-        "evidence": null,
-        "sourceConfidence": "official-source",
-        "analysisConfidence": null,
-        "direction": null,
-        "sourceId": "ethereum"
-      },
-      "assets": [],
-      "titleZh": "以太坊基金會宣布成立平台團隊",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "a60fe4c684fb422af5d5",
-      "title": "Ethereum Protocol Studies 2026",
-      "link": "https://blog.ethereum.org/en/2026/02/17/ethereum-protocol-studies-26",
-      "publishedAt": "2026-02-17T00:00:00.000Z",
-      "source": "Ethereum Foundation",
-      "sourceId": "ethereum",
-      "markets": [
-        "crypto"
-      ],
-      "kind": "news",
-      "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.720Z",
-      "contentType": "news",
-      "impact": {
-        "stars": null,
-        "impactImportance": null,
-        "reason": "尚未評估；標題不足以判定影響力",
-        "ruleVersion": "unassessed-v1",
-        "evidence": null,
-        "sourceConfidence": "official-source",
-        "analysisConfidence": null,
-        "direction": null,
-        "sourceId": "ethereum"
-      },
-      "assets": [
-        {
-          "id": "crypto:ethereum",
-          "market": "crypto",
-          "symbol": "ETH",
-          "name": "以太坊",
-          "aliases": [
-            "Ethereum",
-            "以太幣",
-            "以太币",
-            "ethereum"
-          ],
-          "projectId": "ethereum",
-          "venueSymbol": "ETHUSDT"
-        }
-      ],
-      "titleZh": "2026 年以太坊協定研究計畫",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "6e5b3e8c610cbc72c34b",
-      "title": "CPI for all items rises 0.2% in January; shelter up",
-      "link": "https://www.bls.gov/news.release/archives/cpi_02132026.htm",
-      "publishedAt": "2026-02-13T13:30:00.000Z",
-      "source": "U.S. BLS · CPI",
-      "sourceId": "bls-cpi",
-      "markets": [
-        "crypto"
-      ],
-      "kind": "news",
-      "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.570Z",
-      "contentType": "news",
-      "impact": {
-        "stars": 5,
-        "impactImportance": 5,
-        "reason": "美國官方消費者物價指數發布；星級只表示事件類別的重要性，不表示多空或結果",
-        "ruleVersion": "official-release-category-v1",
-        "evidence": "https://www.bls.gov/news.release/archives/cpi_02132026.htm",
-        "sourceConfidence": "official-source",
-        "analysisConfidence": null,
-        "direction": null,
-        "sourceId": "bls-cpi"
-      },
-      "assets": [],
-      "titleZh": "1 月整體消費者物價指數上升 0.2%；居住成本上漲",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "f25d0badeb8b8810ebe9",
-      "title": "Executive Leadership Update",
-      "link": "https://blog.ethereum.org/en/2026/02/13/leadership-update",
-      "publishedAt": "2026-02-13T00:00:00.000Z",
-      "source": "Ethereum Foundation",
-      "sourceId": "ethereum",
-      "markets": [
-        "crypto"
-      ],
-      "kind": "news",
-      "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.720Z",
-      "contentType": "news",
-      "impact": {
-        "stars": null,
-        "impactImportance": null,
-        "reason": "尚未評估；標題不足以判定影響力",
-        "ruleVersion": "unassessed-v1",
-        "evidence": null,
-        "sourceConfidence": "official-source",
-        "analysisConfidence": null,
-        "direction": null,
-        "sourceId": "ethereum"
-      },
-      "assets": [],
-      "titleZh": "以太坊基金會高階領導團隊近況",
-      "translationStatus": "translated"
-    }
-  ],
-  "pendingNews": [
     {
       "id": "4128f9e23a83ca2d98d4",
       "title": "Bitcoin miners confirmed a quantum-resistant test payment without a network upgrade",
@@ -216181,7 +216256,7 @@
       ],
       "kind": "news",
       "verified": "publisher-feed",
-      "fetchedAt": "2026-12-06T20:44:40.355Z",
+      "fetchedAt": "2026-12-07T08:38:24.743Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -216299,7 +216374,7 @@
       ],
       "kind": "news",
       "verified": "publisher-feed",
-      "fetchedAt": "2026-12-06T20:44:40.355Z",
+      "fetchedAt": "2026-12-07T08:38:24.743Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -216430,7 +216505,7 @@
       ],
       "kind": "news",
       "verified": "publisher-feed",
-      "fetchedAt": "2026-12-06T20:44:40.355Z",
+      "fetchedAt": "2026-12-07T08:38:24.743Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -216473,7 +216548,7 @@
       ],
       "kind": "news",
       "verified": "publisher-feed",
-      "fetchedAt": "2026-12-06T20:44:40.322Z",
+      "fetchedAt": "2026-12-07T08:38:24.700Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -216517,7 +216592,7 @@
       ],
       "kind": "news",
       "verified": "publisher-feed",
-      "fetchedAt": "2026-12-06T20:44:40.356Z",
+      "fetchedAt": "2026-12-07T08:38:24.743Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -216690,7 +216765,7 @@
       ],
       "kind": "news",
       "verified": "publisher-feed",
-      "fetchedAt": "2026-12-06T20:44:40.356Z",
+      "fetchedAt": "2026-12-07T08:38:24.743Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -216853,7 +216928,7 @@
       ],
       "kind": "news",
       "verified": "publisher-feed",
-      "fetchedAt": "2026-12-06T20:44:40.356Z",
+      "fetchedAt": "2026-12-07T08:38:24.743Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -216942,7 +217017,7 @@
       ],
       "kind": "news",
       "verified": "publisher-feed",
-      "fetchedAt": "2026-12-06T20:44:40.356Z",
+      "fetchedAt": "2026-12-07T08:38:24.743Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -216971,7 +217046,7 @@
       ],
       "kind": "news",
       "verified": "publisher-feed",
-      "fetchedAt": "2026-12-06T20:44:40.530Z",
+      "fetchedAt": "2026-12-07T08:38:24.969Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -217000,7 +217075,7 @@
       ],
       "kind": "news",
       "verified": "publisher-feed",
-      "fetchedAt": "2026-12-06T20:44:40.531Z",
+      "fetchedAt": "2026-12-07T08:38:24.969Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -217136,7 +217211,7 @@
       ],
       "kind": "news",
       "verified": "publisher-feed",
-      "fetchedAt": "2026-12-06T20:44:40.531Z",
+      "fetchedAt": "2026-12-07T08:38:24.969Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -217165,7 +217240,7 @@
       ],
       "kind": "news",
       "verified": "official-source",
-      "fetchedAt": "2026-12-06T20:44:40.720Z",
+      "fetchedAt": "2026-12-07T08:38:25.242Z",
       "contentType": "news",
       "impact": {
         "stars": null,
@@ -220852,7 +220927,7 @@
       "startsAt": "2026-09-10T21:30:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -220884,7 +220959,7 @@
       "startsAt": "2026-09-10T21:30:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -220916,7 +220991,7 @@
       "startsAt": "2026-09-10T21:30:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -220948,7 +221023,7 @@
       "startsAt": "2026-08-20T15:00:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -220980,7 +221055,7 @@
       "startsAt": "2026-07-16T13:45:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -221012,7 +221087,7 @@
       "startsAt": "2026-07-14T00:15:15.000Z",
       "projectId": "ens",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -221044,7 +221119,7 @@
       "startsAt": "2026-07-09T22:54:22.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -221076,7 +221151,7 @@
       "startsAt": "2026-07-07T18:57:52.000Z",
       "projectId": "ens",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -221108,7 +221183,7 @@
       "startsAt": "2026-07-02T18:54:32.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -221140,7 +221215,7 @@
       "startsAt": "2026-06-26T11:57:51.000Z",
       "projectId": "ens",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -221172,7 +221247,7 @@
       "startsAt": "2026-06-25T19:44:42.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -221204,7 +221279,7 @@
       "startsAt": "2026-06-25T16:30:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -221236,7 +221311,7 @@
       "startsAt": "2026-06-24T01:00:00.000Z",
       "projectId": "ens",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -221268,7 +221343,7 @@
       "startsAt": "2026-06-23T16:43:32.000Z",
       "projectId": "ens",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -221300,7 +221375,7 @@
       "startsAt": "2026-06-18T16:40:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -221332,7 +221407,7 @@
       "startsAt": "2026-06-18T16:22:51.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -221364,7 +221439,7 @@
       "startsAt": "2026-05-28T15:55:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -221396,7 +221471,7 @@
       "startsAt": "2026-05-28T13:38:38.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -221428,7 +221503,7 @@
       "startsAt": "2026-05-27T02:22:27.000Z",
       "projectId": "ens",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -221460,7 +221535,7 @@
       "startsAt": "2026-05-11T19:10:31.000Z",
       "projectId": "ens",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -221492,7 +221567,7 @@
       "startsAt": "2026-05-05T02:00:00.000Z",
       "projectId": "ens",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -221524,7 +221599,7 @@
       "startsAt": "2026-04-30T18:54:51.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -221556,7 +221631,7 @@
       "startsAt": "2026-04-02T17:00:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -221588,7 +221663,7 @@
       "startsAt": "2026-04-02T17:00:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -221620,7 +221695,7 @@
       "startsAt": "2026-03-26T19:45:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -221652,7 +221727,7 @@
       "startsAt": "2026-03-26T18:36:17.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -221684,7 +221759,7 @@
       "startsAt": "2026-03-05T15:47:31.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -221716,7 +221791,7 @@
       "startsAt": "2026-02-05T17:44:20.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -221748,7 +221823,7 @@
       "startsAt": "2026-02-04T21:05:54.000Z",
       "projectId": "ens",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -221780,7 +221855,7 @@
       "startsAt": "2025-12-04T23:30:56.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -222827,7 +222902,7 @@
         "ruleVersion": "official-upgrade-category-v1",
         "reason": "官方確認的網路升級；星級表示事件類別重要性，不代表漲跌。"
       },
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "category": "network",
       "occursAt": "2026-10-06T13:53:36.000Z",
       "projectId": "ethereum",
@@ -222871,7 +222946,7 @@
       "startsAt": "2026-09-10T21:30:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -222904,7 +222979,7 @@
       "startsAt": "2026-09-10T21:30:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -222937,7 +223012,7 @@
       "startsAt": "2026-09-10T21:30:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -222970,7 +223045,7 @@
       "startsAt": "2026-08-20T15:00:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -223003,7 +223078,7 @@
       "startsAt": "2026-07-16T13:45:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -223036,7 +223111,7 @@
       "startsAt": "2026-07-14T00:15:15.000Z",
       "projectId": "ens",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -223069,7 +223144,7 @@
       "startsAt": "2026-07-09T22:54:22.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -223102,7 +223177,7 @@
       "startsAt": "2026-07-07T18:57:52.000Z",
       "projectId": "ens",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -223135,7 +223210,7 @@
       "startsAt": "2026-07-02T18:54:32.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -223168,7 +223243,7 @@
       "startsAt": "2026-06-26T11:57:51.000Z",
       "projectId": "ens",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -223201,7 +223276,7 @@
       "startsAt": "2026-06-25T19:44:42.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -223234,7 +223309,7 @@
       "startsAt": "2026-06-25T16:30:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -223267,7 +223342,7 @@
       "startsAt": "2026-06-24T01:00:00.000Z",
       "projectId": "ens",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -223300,7 +223375,7 @@
       "startsAt": "2026-06-23T16:43:32.000Z",
       "projectId": "ens",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -223333,7 +223408,7 @@
       "startsAt": "2026-06-18T16:40:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -223366,7 +223441,7 @@
       "startsAt": "2026-06-18T16:22:51.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -223399,7 +223474,7 @@
       "startsAt": "2026-05-28T15:55:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -223432,7 +223507,7 @@
       "startsAt": "2026-05-28T13:38:38.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -223465,7 +223540,7 @@
       "startsAt": "2026-05-27T02:22:27.000Z",
       "projectId": "ens",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -223498,7 +223573,7 @@
       "startsAt": "2026-05-11T19:10:31.000Z",
       "projectId": "ens",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -223531,7 +223606,7 @@
       "startsAt": "2026-05-05T02:00:00.000Z",
       "projectId": "ens",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -223564,7 +223639,7 @@
       "startsAt": "2026-04-30T18:54:51.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -223597,7 +223672,7 @@
       "startsAt": "2026-04-02T17:00:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -223630,7 +223705,7 @@
       "startsAt": "2026-04-02T17:00:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -223663,7 +223738,7 @@
       "startsAt": "2026-03-26T19:45:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -223696,7 +223771,7 @@
       "startsAt": "2026-03-26T18:36:17.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -223729,7 +223804,7 @@
       "startsAt": "2026-03-05T15:47:31.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -223762,7 +223837,7 @@
       "startsAt": "2026-02-05T17:44:20.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -223795,7 +223870,7 @@
       "startsAt": "2026-02-04T21:05:54.000Z",
       "projectId": "ens",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -223828,7 +223903,7 @@
       "startsAt": "2025-12-04T23:30:56.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -223861,7 +223936,7 @@
       "startsAt": "2025-12-04T22:45:35.000Z",
       "projectId": "ens",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -223893,7 +223968,7 @@
       "startsAt": "2025-12-04T22:45:35.000Z",
       "projectId": "ens",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -223926,7 +224001,7 @@
       "startsAt": "2025-11-28T22:44:34.000Z",
       "projectId": "ens",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -223958,7 +224033,7 @@
       "startsAt": "2025-11-28T22:44:34.000Z",
       "projectId": "ens",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -223991,7 +224066,7 @@
       "startsAt": "2025-11-27T19:00:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -224023,7 +224098,7 @@
       "startsAt": "2025-11-27T19:00:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -224056,7 +224131,7 @@
       "startsAt": "2025-11-20T11:56:23.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -224088,7 +224163,7 @@
       "startsAt": "2025-11-20T11:56:23.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -224121,7 +224196,7 @@
       "startsAt": "2025-11-20T11:53:45.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -224153,7 +224228,7 @@
       "startsAt": "2025-11-20T11:53:45.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -224186,7 +224261,7 @@
       "startsAt": "2025-11-13T16:55:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -224218,7 +224293,7 @@
       "startsAt": "2025-11-13T16:55:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -224251,7 +224326,7 @@
       "startsAt": "2025-11-06T11:00:13.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -224283,7 +224358,7 @@
       "startsAt": "2025-11-06T11:00:13.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -224316,7 +224391,7 @@
       "startsAt": "2025-11-05T17:35:41.000Z",
       "projectId": "ens",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -224348,7 +224423,7 @@
       "startsAt": "2025-11-05T17:35:41.000Z",
       "projectId": "ens",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -224381,7 +224456,7 @@
       "startsAt": "2025-11-05T16:13:08.000Z",
       "projectId": "ens",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -224413,7 +224488,7 @@
       "startsAt": "2025-11-05T16:13:08.000Z",
       "projectId": "ens",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -224446,7 +224521,7 @@
       "startsAt": "2025-11-05T15:10:31.000Z",
       "projectId": "ens",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -224478,7 +224553,7 @@
       "startsAt": "2025-11-05T15:10:31.000Z",
       "projectId": "ens",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -224511,7 +224586,7 @@
       "startsAt": "2025-10-23T16:20:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -224543,7 +224618,7 @@
       "startsAt": "2025-10-23T16:20:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -224576,7 +224651,7 @@
       "startsAt": "2025-10-16T22:11:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -224608,7 +224683,7 @@
       "startsAt": "2025-10-16T22:11:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -224641,7 +224716,7 @@
       "startsAt": "2025-10-16T12:13:05.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -224673,7 +224748,7 @@
       "startsAt": "2025-10-16T12:13:05.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -224706,7 +224781,7 @@
       "startsAt": "2025-10-09T15:30:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -224738,7 +224813,7 @@
       "startsAt": "2025-10-09T15:30:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -224771,7 +224846,7 @@
       "startsAt": "2025-09-25T19:00:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -224803,7 +224878,7 @@
       "startsAt": "2025-09-25T19:00:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -224836,7 +224911,7 @@
       "startsAt": "2025-09-04T22:11:23.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -224868,7 +224943,7 @@
       "startsAt": "2025-09-04T22:11:23.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -224901,7 +224976,7 @@
       "startsAt": "2025-09-04T22:11:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -224933,7 +225008,7 @@
       "startsAt": "2025-09-04T22:11:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -224966,7 +225041,7 @@
       "startsAt": "2025-08-28T17:44:19.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -224998,7 +225073,7 @@
       "startsAt": "2025-08-28T17:44:19.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -225031,7 +225106,7 @@
       "startsAt": "2025-07-31T22:00:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -225063,7 +225138,7 @@
       "startsAt": "2025-07-31T22:00:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -225096,7 +225171,7 @@
       "startsAt": "2025-07-24T17:00:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -225128,7 +225203,7 @@
       "startsAt": "2025-07-24T17:00:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -225161,7 +225236,7 @@
       "startsAt": "2025-07-24T15:00:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -225193,7 +225268,7 @@
       "startsAt": "2025-07-24T15:00:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -225226,7 +225301,7 @@
       "startsAt": "2025-07-18T00:30:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -225258,7 +225333,7 @@
       "startsAt": "2025-07-18T00:30:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -225291,7 +225366,7 @@
       "startsAt": "2025-07-17T03:09:13.000Z",
       "projectId": "ens",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -225323,7 +225398,7 @@
       "startsAt": "2025-07-17T03:09:13.000Z",
       "projectId": "ens",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -225356,7 +225431,7 @@
       "startsAt": "2025-07-10T21:00:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -225388,7 +225463,7 @@
       "startsAt": "2025-07-10T21:00:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -225421,7 +225496,7 @@
       "startsAt": "2025-07-10T20:00:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -225453,7 +225528,7 @@
       "startsAt": "2025-07-10T20:00:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -225486,7 +225561,7 @@
       "startsAt": "2025-07-10T13:00:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -225518,7 +225593,7 @@
       "startsAt": "2025-07-10T13:00:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -225551,7 +225626,7 @@
       "startsAt": "2025-07-04T11:14:18.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -225583,7 +225658,7 @@
       "startsAt": "2025-07-04T11:14:18.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -225616,7 +225691,7 @@
       "startsAt": "2025-06-27T06:28:32.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -225648,7 +225723,7 @@
       "startsAt": "2025-06-27T06:28:32.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -225681,7 +225756,7 @@
       "startsAt": "2025-06-26T15:13:06.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -225713,7 +225788,7 @@
       "startsAt": "2025-06-26T15:13:06.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -225746,7 +225821,7 @@
       "startsAt": "2025-06-25T20:47:57.000Z",
       "projectId": "ens",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -225778,7 +225853,7 @@
       "startsAt": "2025-06-25T20:47:57.000Z",
       "projectId": "ens",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -225811,7 +225886,7 @@
       "startsAt": "2025-06-19T16:20:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -225843,7 +225918,7 @@
       "startsAt": "2025-06-19T16:20:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -225876,7 +225951,7 @@
       "startsAt": "2025-06-19T13:58:59.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -225908,7 +225983,7 @@
       "startsAt": "2025-06-19T13:58:59.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -225941,7 +226016,7 @@
       "startsAt": "2025-06-12T20:51:39.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -225973,7 +226048,7 @@
       "startsAt": "2025-06-12T20:51:39.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -226006,7 +226081,7 @@
       "startsAt": "2025-06-12T14:43:08.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -226038,7 +226113,7 @@
       "startsAt": "2025-06-12T14:43:08.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -226071,7 +226146,7 @@
       "startsAt": "2025-06-05T18:00:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -226103,7 +226178,7 @@
       "startsAt": "2025-06-05T18:00:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -226136,7 +226211,7 @@
       "startsAt": "2025-05-29T23:00:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -226168,7 +226243,7 @@
       "startsAt": "2025-05-29T23:00:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -226201,7 +226276,7 @@
       "startsAt": "2025-05-29T21:00:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -226233,7 +226308,7 @@
       "startsAt": "2025-05-29T21:00:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -226266,7 +226341,7 @@
       "startsAt": "2025-05-22T15:00:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -226298,7 +226373,7 @@
       "startsAt": "2025-05-22T15:00:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -226331,7 +226406,7 @@
       "startsAt": "2025-05-16T00:00:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -226363,7 +226438,7 @@
       "startsAt": "2025-05-16T00:00:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -226396,7 +226471,7 @@
       "startsAt": "2025-05-07T22:53:32.000Z",
       "projectId": "ens",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -226428,7 +226503,7 @@
       "startsAt": "2025-05-07T22:53:32.000Z",
       "projectId": "ens",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -226461,7 +226536,7 @@
       "startsAt": "2025-05-01T16:00:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -226493,7 +226568,7 @@
       "startsAt": "2025-05-01T16:00:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -226526,7 +226601,7 @@
       "startsAt": "2025-05-01T13:00:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -226558,7 +226633,7 @@
       "startsAt": "2025-05-01T13:00:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -226591,7 +226666,7 @@
       "startsAt": "2025-04-16T22:09:33.000Z",
       "projectId": "ens",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -226623,7 +226698,7 @@
       "startsAt": "2025-04-16T22:09:33.000Z",
       "projectId": "ens",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -226656,7 +226731,7 @@
       "startsAt": "2025-04-16T13:02:51.000Z",
       "projectId": "ens",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -226688,7 +226763,7 @@
       "startsAt": "2025-04-16T13:02:51.000Z",
       "projectId": "ens",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -226721,7 +226796,7 @@
       "startsAt": "2025-04-13T12:31:19.000Z",
       "projectId": "ens",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -226753,7 +226828,7 @@
       "startsAt": "2025-04-13T12:31:19.000Z",
       "projectId": "ens",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -226786,7 +226861,7 @@
       "startsAt": "2025-04-13T10:30:00.000Z",
       "projectId": "ens",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -226818,7 +226893,7 @@
       "startsAt": "2025-04-13T10:30:00.000Z",
       "projectId": "ens",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -226851,7 +226926,7 @@
       "startsAt": "2025-03-27T21:21:19.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -226883,7 +226958,7 @@
       "startsAt": "2025-03-27T21:21:19.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -226916,7 +226991,7 @@
       "startsAt": "2025-03-27T21:11:34.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -226948,7 +227023,7 @@
       "startsAt": "2025-03-27T21:11:34.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -226981,7 +227056,7 @@
       "startsAt": "2025-03-27T20:26:31.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -227013,7 +227088,7 @@
       "startsAt": "2025-03-27T20:26:31.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -227046,7 +227121,7 @@
       "startsAt": "2025-03-27T20:00:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -227078,7 +227153,7 @@
       "startsAt": "2025-03-27T20:00:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -227111,7 +227186,7 @@
       "startsAt": "2025-03-20T18:30:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -227143,7 +227218,7 @@
       "startsAt": "2025-03-20T18:30:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -227176,7 +227251,7 @@
       "startsAt": "2025-03-20T17:54:59.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -227208,7 +227283,7 @@
       "startsAt": "2025-03-20T17:54:59.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -227241,7 +227316,7 @@
       "startsAt": "2025-03-07T00:00:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -227273,7 +227348,7 @@
       "startsAt": "2025-03-07T00:00:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -227306,7 +227381,7 @@
       "startsAt": "2025-02-20T23:58:50.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -227338,7 +227413,7 @@
       "startsAt": "2025-02-20T23:58:50.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -227371,7 +227446,7 @@
       "startsAt": "2025-02-20T23:00:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -227403,7 +227478,7 @@
       "startsAt": "2025-02-20T23:00:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -227436,7 +227511,7 @@
       "startsAt": "2025-02-19T21:50:24.000Z",
       "projectId": "ens",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -227468,7 +227543,7 @@
       "startsAt": "2025-02-19T21:50:24.000Z",
       "projectId": "ens",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -227501,7 +227576,7 @@
       "startsAt": "2025-02-13T22:23:37.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -227533,7 +227608,7 @@
       "startsAt": "2025-02-13T22:23:37.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -227566,7 +227641,7 @@
       "startsAt": "2025-02-06T18:55:46.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -227598,7 +227673,7 @@
       "startsAt": "2025-02-06T18:55:46.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -227631,7 +227706,7 @@
       "startsAt": "2025-01-31T04:30:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -227663,7 +227738,7 @@
       "startsAt": "2025-01-31T04:30:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -227696,7 +227771,7 @@
       "startsAt": "2025-01-24T00:06:29.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -227728,7 +227803,7 @@
       "startsAt": "2025-01-24T00:06:29.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -228411,7 +228486,7 @@
       "startsAt": "2026-10-15T20:05:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -228443,7 +228518,7 @@
       "startsAt": "2026-10-15T20:05:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -228476,7 +228551,7 @@
       "startsAt": "2026-10-15T20:00:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -228508,7 +228583,7 @@
       "startsAt": "2026-10-15T20:00:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -228541,7 +228616,7 @@
       "startsAt": "2026-10-15T20:00:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -228573,7 +228648,7 @@
       "startsAt": "2026-10-15T20:00:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -228606,7 +228681,7 @@
       "startsAt": "2026-10-15T20:00:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -228638,7 +228713,7 @@
       "startsAt": "2026-10-15T20:00:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -228671,7 +228746,7 @@
       "startsAt": "2026-10-21T21:00:00.000Z",
       "projectId": "ens",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -228703,7 +228778,7 @@
       "startsAt": "2026-10-21T21:00:00.000Z",
       "projectId": "ens",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -228801,7 +228876,7 @@
       "startsAt": "2026-10-29T20:45:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -228833,7 +228908,7 @@
       "startsAt": "2026-10-29T20:45:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -228866,7 +228941,7 @@
       "startsAt": "2026-10-29T18:15:08.000Z",
       "projectId": "ens",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -228898,7 +228973,7 @@
       "startsAt": "2026-10-29T18:15:08.000Z",
       "projectId": "ens",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -229003,7 +229078,7 @@
       "startsAt": "2026-11-09T14:30:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -229035,7 +229110,7 @@
       "startsAt": "2026-11-09T14:30:00.000Z",
       "projectId": "arbitrumfoundation",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -229140,7 +229215,7 @@
       "startsAt": "2026-11-16T18:30:00.000Z",
       "projectId": "ens",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -229172,7 +229247,7 @@
       "startsAt": "2026-11-16T18:30:00.000Z",
       "projectId": "ens",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -229205,7 +229280,7 @@
       "startsAt": "2026-11-16T16:32:33.000Z",
       "projectId": "ens",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -229237,7 +229312,7 @@
       "startsAt": "2026-11-16T16:32:33.000Z",
       "projectId": "ens",
       "assets": [],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "impact": {
         "stars": null,
         "ruleVersion": "unassessed-v1",
@@ -229255,7 +229330,7 @@
       "markets": [
         "crypto"
       ],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "status": "confirmed",
       "announcementStatus": "confirmed",
       "impact": {
@@ -229283,7 +229358,7 @@
       "markets": [
         "crypto"
       ],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "status": "confirmed",
       "announcementStatus": "confirmed",
       "impact": {
@@ -229311,7 +229386,7 @@
       "markets": [
         "crypto"
       ],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "status": "confirmed",
       "announcementStatus": "confirmed",
       "impact": {
@@ -229339,7 +229414,7 @@
       "markets": [
         "crypto"
       ],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "status": "confirmed",
       "announcementStatus": "confirmed",
       "impact": {
@@ -229367,7 +229442,7 @@
       "markets": [
         "crypto"
       ],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "status": "confirmed",
       "announcementStatus": "confirmed",
       "impact": {
@@ -229395,7 +229470,7 @@
       "markets": [
         "crypto"
       ],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "status": "confirmed",
       "announcementStatus": "confirmed",
       "impact": {
@@ -229423,7 +229498,7 @@
       "markets": [
         "crypto"
       ],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "status": "confirmed",
       "announcementStatus": "confirmed",
       "impact": {
@@ -229451,7 +229526,7 @@
       "markets": [
         "crypto"
       ],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "status": "confirmed",
       "announcementStatus": "confirmed",
       "impact": {
@@ -229479,7 +229554,7 @@
       "markets": [
         "crypto"
       ],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "status": "confirmed",
       "announcementStatus": "confirmed",
       "impact": {
@@ -229507,7 +229582,7 @@
       "markets": [
         "crypto"
       ],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "status": "confirmed",
       "announcementStatus": "confirmed",
       "impact": {
@@ -229535,7 +229610,7 @@
       "markets": [
         "crypto"
       ],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "status": "confirmed",
       "announcementStatus": "confirmed",
       "impact": {
@@ -229563,7 +229638,7 @@
       "markets": [
         "crypto"
       ],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "status": "confirmed",
       "announcementStatus": "confirmed",
       "impact": {
@@ -229591,7 +229666,7 @@
       "markets": [
         "crypto"
       ],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "status": "confirmed",
       "announcementStatus": "confirmed",
       "impact": {
@@ -229619,7 +229694,7 @@
       "markets": [
         "crypto"
       ],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "status": "confirmed",
       "announcementStatus": "confirmed",
       "impact": {
@@ -229647,7 +229722,7 @@
       "markets": [
         "crypto"
       ],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "status": "confirmed",
       "announcementStatus": "confirmed",
       "impact": {
@@ -229675,7 +229750,7 @@
       "markets": [
         "crypto"
       ],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "status": "confirmed",
       "announcementStatus": "confirmed",
       "impact": {
@@ -229703,7 +229778,7 @@
       "markets": [
         "crypto"
       ],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "status": "confirmed",
       "announcementStatus": "confirmed",
       "impact": {
@@ -229731,7 +229806,7 @@
       "markets": [
         "crypto"
       ],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "status": "confirmed",
       "announcementStatus": "confirmed",
       "impact": {
@@ -229759,7 +229834,7 @@
       "markets": [
         "crypto"
       ],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "status": "confirmed",
       "announcementStatus": "confirmed",
       "impact": {
@@ -229787,7 +229862,7 @@
       "markets": [
         "crypto"
       ],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "status": "confirmed",
       "announcementStatus": "confirmed",
       "impact": {
@@ -229815,7 +229890,7 @@
       "markets": [
         "crypto"
       ],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "status": "confirmed",
       "announcementStatus": "confirmed",
       "impact": {
@@ -229843,7 +229918,7 @@
       "markets": [
         "crypto"
       ],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "status": "confirmed",
       "announcementStatus": "confirmed",
       "impact": {
@@ -229871,7 +229946,7 @@
       "markets": [
         "crypto"
       ],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "status": "confirmed",
       "announcementStatus": "confirmed",
       "impact": {
@@ -229899,7 +229974,7 @@
       "markets": [
         "crypto"
       ],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "status": "estimated",
       "announcementStatus": "estimated",
       "impact": {
@@ -229927,7 +230002,7 @@
       "markets": [
         "crypto"
       ],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "status": "confirmed",
       "announcementStatus": "confirmed",
       "impact": {
@@ -229955,7 +230030,7 @@
       "markets": [
         "crypto"
       ],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "status": "confirmed",
       "announcementStatus": "confirmed",
       "impact": {
@@ -229983,7 +230058,7 @@
       "markets": [
         "crypto"
       ],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "status": "estimated",
       "announcementStatus": "estimated",
       "impact": {
@@ -230011,7 +230086,7 @@
       "markets": [
         "crypto"
       ],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "status": "confirmed",
       "announcementStatus": "confirmed",
       "impact": {
@@ -230039,7 +230114,7 @@
       "markets": [
         "crypto"
       ],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "status": "confirmed",
       "announcementStatus": "confirmed",
       "impact": {
@@ -230067,7 +230142,7 @@
       "markets": [
         "crypto"
       ],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "status": "estimated",
       "announcementStatus": "estimated",
       "impact": {
@@ -230095,7 +230170,7 @@
       "markets": [
         "crypto"
       ],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "status": "confirmed",
       "announcementStatus": "confirmed",
       "impact": {
@@ -230123,7 +230198,7 @@
       "markets": [
         "crypto"
       ],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "status": "confirmed",
       "announcementStatus": "confirmed",
       "impact": {
@@ -230151,7 +230226,7 @@
       "markets": [
         "crypto"
       ],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "status": "estimated",
       "announcementStatus": "estimated",
       "impact": {
@@ -230179,7 +230254,7 @@
       "markets": [
         "crypto"
       ],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "status": "confirmed",
       "announcementStatus": "confirmed",
       "impact": {
@@ -230207,7 +230282,7 @@
       "markets": [
         "crypto"
       ],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "status": "confirmed",
       "announcementStatus": "confirmed",
       "impact": {
@@ -230235,7 +230310,7 @@
       "markets": [
         "crypto"
       ],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "status": "estimated",
       "announcementStatus": "estimated",
       "impact": {
@@ -230263,7 +230338,7 @@
       "markets": [
         "crypto"
       ],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "status": "confirmed",
       "announcementStatus": "confirmed",
       "impact": {
@@ -230291,7 +230366,7 @@
       "markets": [
         "crypto"
       ],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "status": "confirmed",
       "announcementStatus": "confirmed",
       "impact": {
@@ -230319,7 +230394,7 @@
       "markets": [
         "crypto"
       ],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "status": "estimated",
       "announcementStatus": "estimated",
       "impact": {
@@ -230347,7 +230422,7 @@
       "markets": [
         "crypto"
       ],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "status": "confirmed",
       "announcementStatus": "confirmed",
       "impact": {
@@ -230375,7 +230450,7 @@
       "markets": [
         "crypto"
       ],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "status": "confirmed",
       "announcementStatus": "confirmed",
       "impact": {
@@ -230403,7 +230478,7 @@
       "markets": [
         "crypto"
       ],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "status": "estimated",
       "announcementStatus": "estimated",
       "impact": {
@@ -230431,7 +230506,7 @@
       "markets": [
         "crypto"
       ],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "status": "confirmed",
       "announcementStatus": "confirmed",
       "impact": {
@@ -230459,7 +230534,7 @@
       "markets": [
         "crypto"
       ],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "status": "confirmed",
       "announcementStatus": "confirmed",
       "impact": {
@@ -230487,7 +230562,7 @@
       "markets": [
         "crypto"
       ],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "status": "estimated",
       "announcementStatus": "estimated",
       "impact": {
@@ -230515,7 +230590,7 @@
       "markets": [
         "crypto"
       ],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "status": "confirmed",
       "announcementStatus": "confirmed",
       "impact": {
@@ -230543,7 +230618,7 @@
       "markets": [
         "crypto"
       ],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "status": "confirmed",
       "announcementStatus": "confirmed",
       "impact": {
@@ -230571,7 +230646,7 @@
       "markets": [
         "crypto"
       ],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "status": "estimated",
       "announcementStatus": "estimated",
       "impact": {
@@ -230599,7 +230674,7 @@
       "markets": [
         "crypto"
       ],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "status": "confirmed",
       "announcementStatus": "confirmed",
       "impact": {
@@ -230629,7 +230704,7 @@
       "markets": [
         "crypto"
       ],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "status": "confirmed",
       "announcementStatus": "confirmed",
       "impact": {
@@ -230659,7 +230734,7 @@
       "markets": [
         "crypto"
       ],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "status": "confirmed",
       "announcementStatus": "confirmed",
       "impact": {
@@ -230682,14 +230757,41 @@
     },
     {
       "sourceId": "foresight-calendar",
-      "sourceUrl": "https://www.upbit.com/service_center/notice?id=6743&view=share",
-      "link": "https://www.upbit.com/service_center/notice?id=6743&view=share",
-      "title": "Upbit 终止 HBD 与 DNT 交易服务",
+      "sourceUrl": "https://www.nadanews.com/390078",
+      "link": "https://www.nadanews.com/390078",
+      "title": "NOTA 预计在东京证券交易所 Growth 市场挂牌",
       "kind": "event",
       "markets": [
         "crypto"
       ],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
+      "status": "estimated",
+      "announcementStatus": "estimated",
+      "impact": {
+        "stars": null,
+        "ruleVersion": "unassessed-v1",
+        "reason": "來源未提供重要性分級"
+      },
+      "id": "foresight:28335-foresightnews.pro",
+      "source": "Foresight News 區塊鏈日曆",
+      "titleZh": "NOTA 預計在東京證券交易所 Growth 市場掛牌",
+      "translationStatus": "translated",
+      "category": "listing",
+      "date": "2026-12-09",
+      "originalTimezone": null,
+      "scheduleBasis": "Foresight News 公開行事曆所列排程，屬媒體彙整；請以原始公告為準。來源未指定精確時刻時僅顯示日期。",
+      "translationMethod": "machine-title-only"
+    },
+    {
+      "sourceId": "foresight-calendar",
+      "sourceUrl": "https://www.adx.ae/resources/announcements/overview",
+      "link": "https://www.adx.ae/resources/announcements/overview",
+      "title": "灰度 GBTC 与 ETHE 在阿布扎比证券交易所上市",
+      "kind": "event",
+      "markets": [
+        "crypto"
+      ],
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "status": "announced",
       "announcementStatus": "announced",
       "impact": {
@@ -230697,13 +230799,13 @@
         "ruleVersion": "unassessed-v1",
         "reason": "來源未提供重要性分級"
       },
-      "id": "foresight:28334-foresightnews.pro",
+      "id": "foresight:29024-foresightnews.pro",
       "source": "Foresight News 區塊鏈日曆",
-      "titleZh": "Upbit 終止 HBD 與 DNT 交易服務",
+      "titleZh": "灰階 GBTC 與 ETHE 在阿布達比證券交易所上市",
       "translationStatus": "translated",
       "category": "listing",
-      "occursAt": "2026-12-07T06:00:00Z",
-      "originalTimezone": "UTC",
+      "date": "2026-12-09",
+      "originalTimezone": null,
       "scheduleBasis": "Foresight News 公開行事曆所列排程，屬媒體彙整；請以原始公告為準。來源未指定精確時刻時僅顯示日期。",
       "translationMethod": "machine-title-only"
     },
@@ -230716,7 +230818,7 @@
       "markets": [
         "crypto"
       ],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "status": "announced",
       "announcementStatus": "announced",
       "impact": {
@@ -230743,7 +230845,7 @@
       "markets": [
         "crypto"
       ],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "status": "announced",
       "announcementStatus": "announced",
       "impact": {
@@ -230770,7 +230872,7 @@
       "markets": [
         "crypto"
       ],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "status": "announced",
       "announcementStatus": "announced",
       "impact": {
@@ -230797,7 +230899,7 @@
       "markets": [
         "crypto"
       ],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "status": "announced",
       "announcementStatus": "announced",
       "impact": {
@@ -230824,7 +230926,7 @@
       "markets": [
         "crypto"
       ],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "status": "announced",
       "announcementStatus": "announced",
       "impact": {
@@ -230851,7 +230953,7 @@
       "markets": [
         "crypto"
       ],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "status": "announced",
       "announcementStatus": "announced",
       "impact": {
@@ -230878,7 +230980,7 @@
       "markets": [
         "crypto"
       ],
-      "updatedAt": "2026-12-06T20:44:40.203Z",
+      "updatedAt": "2026-12-07T08:38:24.541Z",
       "status": "announced",
       "announcementStatus": "announced",
       "impact": {
@@ -230954,7 +231056,7 @@
       "markets": [
         "crypto"
       ],
-      "from": "2026-12-07",
+      "from": "2026-12-09",
       "to": "2027-01-15",
       "complete": false
     },
@@ -231021,10 +231123,10 @@
   ],
   "assetCatalog": [],
   "translation": {
-    "attempted": 6,
-    "translated": 4,
+    "attempted": 14,
+    "translated": 12,
     "failed": 2,
-    "deferred": 52,
+    "deferred": 68,
     "reason": "translation-rate-limited"
   },
   "methodology": {
