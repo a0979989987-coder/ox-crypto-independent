@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T05:41:19.314Z",
+  "generatedAt": "2027-01-01T00:57:00.424Z",
   "sources": [
     {
       "metric": "nonfarm-payrolls",
       "endpoint": "https://www.bls.gov/news.release/empsit.nr0.htm",
       "status": "error",
-      "lastAttemptAt": "2026-12-11T05:41:19.314Z",
+      "lastAttemptAt": "2027-01-01T00:57:00.424Z",
       "lastSuccessAt": "2026-11-10T19:34:13.196Z",
       "message": "Actual value missing; unsupported release wording"
     },
@@ -14,16 +14,16 @@
       "metric": "cpi-mom",
       "endpoint": "https://www.bls.gov/news.release/cpi.nr0.htm",
       "status": "ready",
-      "lastAttemptAt": "2026-12-11T05:41:19.314Z",
-      "lastSuccessAt": "2026-12-11T05:41:19.314Z",
+      "lastAttemptAt": "2027-01-01T00:57:00.424Z",
+      "lastSuccessAt": "2027-01-01T00:57:00.424Z",
       "message": null
     },
     {
       "metric": "fed-rate",
       "endpoint": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
       "status": "ready",
-      "lastAttemptAt": "2026-12-11T05:41:19.314Z",
-      "lastSuccessAt": "2026-12-11T05:41:19.314Z",
+      "lastAttemptAt": "2027-01-01T00:57:00.424Z",
+      "lastSuccessAt": "2027-01-01T00:57:00.424Z",
       "message": null
     }
   ],
@@ -476,7 +476,7 @@
       "metric": "cpi-mom",
       "occursAt": "2026-12-10T13:30:00.000Z",
       "releasedAt": "2026-12-10T13:30:00.000Z",
-      "updatedAt": "2026-12-11T05:41:19.314Z",
+      "updatedAt": "2027-01-01T00:57:00.424Z",
       "status": "confirmed",
       "previous": 0.4,
       "consensus": null,
@@ -490,6 +490,270 @@
       },
       "matchTitle": "Consumer Price Index for ",
       "unit": "%"
+    },
+    {
+      "id": "macro:fed-rate:2027-01-27",
+      "category": "macro",
+      "kind": "event",
+      "country": "美國",
+      "sourceId": "fed",
+      "source": "Federal Reserve",
+      "markets": [
+        "crypto"
+      ],
+      "title": "美聯準會 FOMC 利率決策",
+      "titleZh": "美聯準會 FOMC 利率決策",
+      "metric": "fed-rate",
+      "occursAt": "2027-01-27T19:00:00.000Z",
+      "releasedAt": null,
+      "updatedAt": "2027-01-01T00:57:00.706Z",
+      "status": "confirmed",
+      "previous": null,
+      "consensus": null,
+      "actual": null,
+      "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "impact": {
+        "stars": 5,
+        "ruleVersion": "official-major-macro-v1",
+        "evidence": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "reason": "官方重大經濟數據／貨幣政策決策，重要性 5 星。"
+      },
+      "date": null,
+      "meetingDate": "2027-01-27",
+      "unit": "%",
+      "allDay": false,
+      "scheduleBasis": "聯準會在會議最後一天美東 14:00 公布決議（台北隔天凌晨），結果以官方聲明為準。"
+    },
+    {
+      "id": "macro:fed-rate:2027-03-17",
+      "category": "macro",
+      "kind": "event",
+      "country": "美國",
+      "sourceId": "fed",
+      "source": "Federal Reserve",
+      "markets": [
+        "crypto"
+      ],
+      "title": "美聯準會 FOMC 利率決策",
+      "titleZh": "美聯準會 FOMC 利率決策",
+      "metric": "fed-rate",
+      "occursAt": "2027-03-17T18:00:00.000Z",
+      "releasedAt": null,
+      "updatedAt": "2027-01-01T00:57:00.706Z",
+      "status": "confirmed",
+      "previous": null,
+      "consensus": null,
+      "actual": null,
+      "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "impact": {
+        "stars": 5,
+        "ruleVersion": "official-major-macro-v1",
+        "evidence": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "reason": "官方重大經濟數據／貨幣政策決策，重要性 5 星。"
+      },
+      "date": null,
+      "meetingDate": "2027-03-17",
+      "unit": "%",
+      "allDay": false,
+      "scheduleBasis": "聯準會在會議最後一天美東 14:00 公布決議（台北隔天凌晨），結果以官方聲明為準。"
+    },
+    {
+      "id": "macro:fed-rate:2027-04-28",
+      "category": "macro",
+      "kind": "event",
+      "country": "美國",
+      "sourceId": "fed",
+      "source": "Federal Reserve",
+      "markets": [
+        "crypto"
+      ],
+      "title": "美聯準會 FOMC 利率決策",
+      "titleZh": "美聯準會 FOMC 利率決策",
+      "metric": "fed-rate",
+      "occursAt": "2027-04-28T18:00:00.000Z",
+      "releasedAt": null,
+      "updatedAt": "2027-01-01T00:57:00.706Z",
+      "status": "confirmed",
+      "previous": null,
+      "consensus": null,
+      "actual": null,
+      "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "impact": {
+        "stars": 5,
+        "ruleVersion": "official-major-macro-v1",
+        "evidence": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "reason": "官方重大經濟數據／貨幣政策決策，重要性 5 星。"
+      },
+      "date": null,
+      "meetingDate": "2027-04-28",
+      "unit": "%",
+      "allDay": false,
+      "scheduleBasis": "聯準會在會議最後一天美東 14:00 公布決議（台北隔天凌晨），結果以官方聲明為準。"
+    },
+    {
+      "id": "macro:fed-rate:2027-06-09",
+      "category": "macro",
+      "kind": "event",
+      "country": "美國",
+      "sourceId": "fed",
+      "source": "Federal Reserve",
+      "markets": [
+        "crypto"
+      ],
+      "title": "美聯準會 FOMC 利率決策",
+      "titleZh": "美聯準會 FOMC 利率決策",
+      "metric": "fed-rate",
+      "occursAt": "2027-06-09T18:00:00.000Z",
+      "releasedAt": null,
+      "updatedAt": "2027-01-01T00:57:00.706Z",
+      "status": "confirmed",
+      "previous": null,
+      "consensus": null,
+      "actual": null,
+      "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "impact": {
+        "stars": 5,
+        "ruleVersion": "official-major-macro-v1",
+        "evidence": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "reason": "官方重大經濟數據／貨幣政策決策，重要性 5 星。"
+      },
+      "date": null,
+      "meetingDate": "2027-06-09",
+      "unit": "%",
+      "allDay": false,
+      "scheduleBasis": "聯準會在會議最後一天美東 14:00 公布決議（台北隔天凌晨），結果以官方聲明為準。"
+    },
+    {
+      "id": "macro:fed-rate:2027-07-28",
+      "category": "macro",
+      "kind": "event",
+      "country": "美國",
+      "sourceId": "fed",
+      "source": "Federal Reserve",
+      "markets": [
+        "crypto"
+      ],
+      "title": "美聯準會 FOMC 利率決策",
+      "titleZh": "美聯準會 FOMC 利率決策",
+      "metric": "fed-rate",
+      "occursAt": "2027-07-28T18:00:00.000Z",
+      "releasedAt": null,
+      "updatedAt": "2027-01-01T00:57:00.706Z",
+      "status": "confirmed",
+      "previous": null,
+      "consensus": null,
+      "actual": null,
+      "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "impact": {
+        "stars": 5,
+        "ruleVersion": "official-major-macro-v1",
+        "evidence": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "reason": "官方重大經濟數據／貨幣政策決策，重要性 5 星。"
+      },
+      "date": null,
+      "meetingDate": "2027-07-28",
+      "unit": "%",
+      "allDay": false,
+      "scheduleBasis": "聯準會在會議最後一天美東 14:00 公布決議（台北隔天凌晨），結果以官方聲明為準。"
+    },
+    {
+      "id": "macro:fed-rate:2027-09-15",
+      "category": "macro",
+      "kind": "event",
+      "country": "美國",
+      "sourceId": "fed",
+      "source": "Federal Reserve",
+      "markets": [
+        "crypto"
+      ],
+      "title": "美聯準會 FOMC 利率決策",
+      "titleZh": "美聯準會 FOMC 利率決策",
+      "metric": "fed-rate",
+      "occursAt": "2027-09-15T18:00:00.000Z",
+      "releasedAt": null,
+      "updatedAt": "2027-01-01T00:57:00.706Z",
+      "status": "confirmed",
+      "previous": null,
+      "consensus": null,
+      "actual": null,
+      "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "impact": {
+        "stars": 5,
+        "ruleVersion": "official-major-macro-v1",
+        "evidence": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "reason": "官方重大經濟數據／貨幣政策決策，重要性 5 星。"
+      },
+      "date": null,
+      "meetingDate": "2027-09-15",
+      "unit": "%",
+      "allDay": false,
+      "scheduleBasis": "聯準會在會議最後一天美東 14:00 公布決議（台北隔天凌晨），結果以官方聲明為準。"
+    },
+    {
+      "id": "macro:fed-rate:2027-10-27",
+      "category": "macro",
+      "kind": "event",
+      "country": "美國",
+      "sourceId": "fed",
+      "source": "Federal Reserve",
+      "markets": [
+        "crypto"
+      ],
+      "title": "美聯準會 FOMC 利率決策",
+      "titleZh": "美聯準會 FOMC 利率決策",
+      "metric": "fed-rate",
+      "occursAt": "2027-10-27T18:00:00.000Z",
+      "releasedAt": null,
+      "updatedAt": "2027-01-01T00:57:00.706Z",
+      "status": "confirmed",
+      "previous": null,
+      "consensus": null,
+      "actual": null,
+      "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "impact": {
+        "stars": 5,
+        "ruleVersion": "official-major-macro-v1",
+        "evidence": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "reason": "官方重大經濟數據／貨幣政策決策，重要性 5 星。"
+      },
+      "date": null,
+      "meetingDate": "2027-10-27",
+      "unit": "%",
+      "allDay": false,
+      "scheduleBasis": "聯準會在會議最後一天美東 14:00 公布決議（台北隔天凌晨），結果以官方聲明為準。"
+    },
+    {
+      "id": "macro:fed-rate:2027-11-17",
+      "category": "macro",
+      "kind": "event",
+      "country": "美國",
+      "sourceId": "fed",
+      "source": "Federal Reserve",
+      "markets": [
+        "crypto"
+      ],
+      "title": "美聯準會 FOMC 利率決策",
+      "titleZh": "美聯準會 FOMC 利率決策",
+      "metric": "fed-rate",
+      "occursAt": "2027-11-17T19:00:00.000Z",
+      "releasedAt": null,
+      "updatedAt": "2027-01-01T00:57:00.706Z",
+      "status": "confirmed",
+      "previous": null,
+      "consensus": null,
+      "actual": null,
+      "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "impact": {
+        "stars": 5,
+        "ruleVersion": "official-major-macro-v1",
+        "evidence": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "reason": "官方重大經濟數據／貨幣政策決策，重要性 5 星。"
+      },
+      "date": null,
+      "meetingDate": "2027-11-17",
+      "unit": "%",
+      "allDay": false,
+      "scheduleBasis": "聯準會在會議最後一天美東 14:00 公布決議（台北隔天凌晨），結果以官方聲明為準。"
     }
   ]
 }
